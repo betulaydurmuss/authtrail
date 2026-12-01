@@ -470,7 +470,11 @@
         <div class="card flush mt"><div class="card-head"><h2>Related events</h2><span class="hint">latest ${f.related.length}</span></div>
           <div class="log scroll">${f.related.map(logRow).join("") || empty("No related events", "This finding has no shared source or account.")}</div></div>`;
       hydrate(view);
-      Viz.burst($("#burst"), f.related.slice().reverse(), evidence);
+      // Only the finding's own window, padded, so a burst is not squeezed
+      // against unrelated activity from days earlier.
+      const pad = Math.max(span, 5 * 60 * 1000);
+      const lo = new Date(f.first) - pad, hi = +new Date(f.last) + pad;
+      Viz.burst($("#burst"), f.related.filter(e => { const t = +new Date(e.time); return t >= lo && t <= hi; }).reverse(), evidence);
     },
   };
 
