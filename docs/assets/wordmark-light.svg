@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="72" viewBox="0 0 360 72" role="img" aria-label="authtrail">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff5a36"/><stop offset="1" stop-color="#ffbf4d"/></linearGradient>
+  </defs>
+  <rect x="4" y="4" width="64" height="64" rx="18" fill="#ffffff" stroke="url(#g)" stroke-opacity=".7" stroke-width="2"/>
+  <path d="M16 50c7-2 9-9 16-10s10 3 15-2 5-13 9-17" fill="none" stroke="url(#g)" stroke-width="3.6" stroke-linecap="round" stroke-dasharray="1.5 7"/>
+  <circle cx="16" cy="50" r="4.4" fill="#14b89a"/>
+  <circle cx="56" cy="21" r="5.6" fill="url(#g)"/>
+  <text x="88" y="46" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" letter-spacing="-1"><tspan fill="#5b6475">auth</tspan><tspan fill="#14171f" font-weight="700">trail</tspan></text>
+  <text x="90" y="63" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" letter-spacing="2.4" fill="#5b6475">AUTH LOGS &#183; MITRE ATT&amp;CK</text>
+</svg>
