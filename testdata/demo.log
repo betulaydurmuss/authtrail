@@ -1,0 +1,1067 @@
+Nov 24 00:08:00 bastion-01 sshd[24516]: Invalid user git from 203.0.113.164 port 50119
+Nov 24 00:08:02 bastion-01 sshd[24516]: Failed password for invalid user git from 203.0.113.164 port 50119 ssh2
+Nov 24 00:08:07 bastion-01 sshd[30870]: Invalid user user from 203.0.113.164 port 32791
+Nov 24 00:08:09 bastion-01 sshd[30870]: Failed password for invalid user user from 203.0.113.164 port 32791 ssh2
+Nov 24 00:08:10 bastion-01 sshd[59762]: Invalid user test from 203.0.113.164 port 56266
+Nov 24 00:08:12 bastion-01 sshd[59762]: Failed password for invalid user test from 203.0.113.164 port 56266 ssh2
+Nov 24 02:27:00 bastion-01 sshd[28003]: Invalid user user from 192.0.2.251 port 47763
+Nov 24 02:27:02 bastion-01 sshd[28003]: Failed password for invalid user user from 192.0.2.251 port 47763 ssh2
+Nov 24 02:27:05 bastion-01 sshd[45069]: Invalid user ftp from 192.0.2.251 port 38980
+Nov 24 02:27:07 bastion-01 sshd[45069]: Failed password for invalid user ftp from 192.0.2.251 port 38980 ssh2
+Nov 24 02:27:22 bastion-01 sshd[36972]: Failed password for root from 192.0.2.251 port 55059 ssh2
+Nov 24 02:27:24 bastion-01 sshd[23453]: Failed password for root from 192.0.2.251 port 48236 ssh2
+Nov 24 02:38:00 bastion-01 sshd[52533]: Invalid user oracle from 203.0.113.221 port 44906
+Nov 24 02:38:02 bastion-01 sshd[52533]: Failed password for invalid user oracle from 203.0.113.221 port 44906 ssh2
+Nov 24 02:38:04 bastion-01 sshd[34559]: Invalid user git from 203.0.113.221 port 43207
+Nov 24 02:38:06 bastion-01 sshd[34559]: Failed password for invalid user git from 203.0.113.221 port 43207 ssh2
+Nov 24 02:38:20 bastion-01 sshd[43316]: Failed password for admin from 203.0.113.221 port 47603 ssh2
+Nov 24 02:38:27 bastion-01 sshd[59166]: Invalid user support from 203.0.113.221 port 52603
+Nov 24 02:38:29 bastion-01 sshd[59166]: Failed password for invalid user support from 203.0.113.221 port 52603 ssh2
+Nov 24 04:45:00 bastion-01 sshd[36969]: Invalid user pi from 192.0.2.243 port 38729
+Nov 24 04:45:02 bastion-01 sshd[36969]: Failed password for invalid user pi from 192.0.2.243 port 38729 ssh2
+Nov 24 06:02:00 bastion-01 sshd[3314]: Invalid user user from 203.0.113.211 port 52235
+Nov 24 06:02:02 bastion-01 sshd[3314]: Failed password for invalid user user from 203.0.113.211 port 52235 ssh2
+Nov 24 06:02:03 bastion-01 sshd[8376]: Invalid user ftp from 203.0.113.211 port 42114
+Nov 24 06:02:05 bastion-01 sshd[8376]: Failed password for invalid user ftp from 203.0.113.211 port 42114 ssh2
+Nov 24 06:15:00 bastion-01 sshd[29986]: Invalid user guest from 203.0.113.182 port 39869
+Nov 24 06:15:02 bastion-01 sshd[29986]: Failed password for invalid user guest from 203.0.113.182 port 39869 ssh2
+Nov 24 06:15:03 bastion-01 sshd[28035]: Invalid user user from 203.0.113.182 port 39460
+Nov 24 06:15:05 bastion-01 sshd[28035]: Failed password for invalid user user from 203.0.113.182 port 39460 ssh2
+Nov 24 06:25:00 bastion-01 sshd[20375]: Failed password for root from 203.0.113.165 port 56131 ssh2
+Nov 24 06:25:07 bastion-01 sshd[12367]: Invalid user user from 203.0.113.165 port 56636
+Nov 24 06:25:09 bastion-01 sshd[12367]: Failed password for invalid user user from 203.0.113.165 port 56636 ssh2
+Nov 24 07:09:00 bastion-01 sshd[31266]: Invalid user ubuntu from 203.0.113.68 port 60266
+Nov 24 07:09:02 bastion-01 sshd[31266]: Failed password for invalid user ubuntu from 203.0.113.68 port 60266 ssh2
+Nov 24 07:09:03 bastion-01 sshd[9419]: Invalid user user from 203.0.113.68 port 33665
+Nov 24 07:09:05 bastion-01 sshd[9419]: Failed password for invalid user user from 203.0.113.68 port 33665 ssh2
+Nov 24 07:09:16 bastion-01 sshd[44915]: Failed password for admin from 203.0.113.68 port 45485 ssh2
+Nov 24 07:09:24 bastion-01 sshd[11747]: Failed password for root from 203.0.113.68 port 45687 ssh2
+Nov 24 08:53:00 bastion-01 sshd[9071]: Invalid user user from 192.0.2.154 port 41547
+Nov 24 08:53:02 bastion-01 sshd[9071]: Failed password for invalid user user from 192.0.2.154 port 41547 ssh2
+Nov 24 08:53:05 bastion-01 sshd[1187]: Failed password for admin from 192.0.2.154 port 55686 ssh2
+Nov 24 08:53:08 bastion-01 sshd[37646]: Invalid user postgres from 192.0.2.154 port 41674
+Nov 24 08:53:10 bastion-01 sshd[37646]: Failed password for invalid user postgres from 192.0.2.154 port 41674 ssh2
+Nov 24 09:15:00 bastion-01 sshd[52826]: Accepted publickey for root from 198.51.100.31 port 47867 ssh2
+Nov 24 11:11:00 bastion-01 sshd[59260]: Invalid user postgres from 192.0.2.157 port 48095
+Nov 24 11:11:02 bastion-01 sshd[59260]: Failed password for invalid user postgres from 192.0.2.157 port 48095 ssh2
+Nov 24 11:11:03 bastion-01 sshd[21997]: Invalid user test from 192.0.2.157 port 57252
+Nov 24 11:11:05 bastion-01 sshd[21997]: Failed password for invalid user test from 192.0.2.157 port 57252 ssh2
+Nov 24 11:11:10 bastion-01 sshd[9468]: Invalid user guest from 192.0.2.157 port 42185
+Nov 24 11:11:12 bastion-01 sshd[9468]: Failed password for invalid user guest from 192.0.2.157 port 42185 ssh2
+Nov 24 11:12:00 bastion-01 sshd[9000]: Failed password for root from 203.0.113.221 port 44931 ssh2
+Nov 24 11:17:00 bastion-01 sshd[14917]: Invalid user support from 192.0.2.194 port 33385
+Nov 24 11:17:02 bastion-01 sshd[14917]: Failed password for invalid user support from 192.0.2.194 port 33385 ssh2
+Nov 24 11:17:10 bastion-01 sshd[7788]: Invalid user pi from 192.0.2.194 port 56479
+Nov 24 11:17:12 bastion-01 sshd[7788]: Failed password for invalid user pi from 192.0.2.194 port 56479 ssh2
+Nov 24 11:34:00 bastion-01 sshd[29666]: Accepted publickey for alice from 198.51.100.7 port 56118 ssh2
+Nov 24 11:40:40 bastion-01 sshd[49285]: Failed password for ci from 198.51.100.20 port 55444 ssh2
+Nov 24 11:41:00 bastion-01 sshd[25025]: Accepted publickey for ci from 198.51.100.20 port 46152 ssh2
+Nov 24 13:49:00 bastion-01 sshd[59654]: Failed password for root from 203.0.113.211 port 56404 ssh2
+Nov 24 13:49:11 bastion-01 sshd[30815]: Invalid user support from 203.0.113.211 port 48330
+Nov 24 13:49:13 bastion-01 sshd[30815]: Failed password for invalid user support from 203.0.113.211 port 48330 ssh2
+Nov 24 13:49:18 bastion-01 sshd[56325]: Invalid user test from 203.0.113.211 port 35869
+Nov 24 13:49:20 bastion-01 sshd[9118]: Invalid user ubuntu from 203.0.113.211 port 42977
+Nov 24 13:49:20 bastion-01 sshd[56325]: Failed password for invalid user test from 203.0.113.211 port 35869 ssh2
+Nov 24 13:49:22 bastion-01 sshd[9118]: Failed password for invalid user ubuntu from 203.0.113.211 port 42977 ssh2
+Nov 24 14:26:00 bastion-01 sshd[47300]: Accepted publickey for backup from 198.51.100.31 port 42492 ssh2
+Nov 24 14:40:00 bastion-01 sshd[27298]: Accepted publickey for backup from 198.51.100.31 port 33194 ssh2
+Nov 24 14:46:00 bastion-01 sshd[37817]: Invalid user ftp from 192.0.2.158 port 45223
+Nov 24 14:46:02 bastion-01 sshd[37817]: Failed password for invalid user ftp from 192.0.2.158 port 45223 ssh2
+Nov 24 14:46:06 bastion-01 sshd[44738]: Invalid user oracle from 192.0.2.158 port 35158
+Nov 24 14:46:08 bastion-01 sshd[44738]: Failed password for invalid user oracle from 192.0.2.158 port 35158 ssh2
+Nov 24 14:46:16 bastion-01 sshd[36637]: Invalid user ftp from 192.0.2.158 port 38749
+Nov 24 14:46:18 bastion-01 sshd[36637]: Failed password for invalid user ftp from 192.0.2.158 port 38749 ssh2
+Nov 24 14:46:18 bastion-01 sshd[58791]: Invalid user user from 192.0.2.158 port 54454
+Nov 24 14:46:20 bastion-01 sshd[58791]: Failed password for invalid user user from 192.0.2.158 port 54454 ssh2
+Nov 24 15:15:00 bastion-01 sshd[48648]: Accepted publickey for deploy from 198.51.100.12 port 48528 ssh2
+Nov 24 15:19:00 bastion-01 sshd[56074]: Invalid user oracle from 203.0.113.29 port 50249
+Nov 24 15:19:02 bastion-01 sshd[56074]: Failed password for invalid user oracle from 203.0.113.29 port 50249 ssh2
+Nov 24 15:19:11 bastion-01 sshd[9088]: Invalid user git from 203.0.113.29 port 49061
+Nov 24 15:19:13 bastion-01 sshd[9088]: Failed password for invalid user git from 203.0.113.29 port 49061 ssh2
+Nov 24 15:19:22 bastion-01 sshd[32843]: Invalid user ubuntu from 203.0.113.29 port 52522
+Nov 24 15:19:24 bastion-01 sshd[32843]: Failed password for invalid user ubuntu from 203.0.113.29 port 52522 ssh2
+Nov 24 15:51:00 bastion-01 sshd[11229]: Failed password for root from 203.0.113.24 port 47661 ssh2
+Nov 24 15:51:06 bastion-01 sshd[50123]: Invalid user oracle from 203.0.113.24 port 41971
+Nov 24 15:51:08 bastion-01 sshd[59026]: Invalid user git from 203.0.113.24 port 50460
+Nov 24 15:51:08 bastion-01 sshd[50123]: Failed password for invalid user oracle from 203.0.113.24 port 41971 ssh2
+Nov 24 15:51:10 bastion-01 sshd[59026]: Failed password for invalid user git from 203.0.113.24 port 50460 ssh2
+Nov 24 15:51:15 bastion-01 sshd[38251]: Invalid user test from 203.0.113.24 port 42439
+Nov 24 15:51:17 bastion-01 sshd[38251]: Failed password for invalid user test from 203.0.113.24 port 42439 ssh2
+Nov 24 16:17:00 bastion-01 sshd[14662]: Invalid user support from 192.0.2.111 port 60145
+Nov 24 16:17:02 bastion-01 sshd[14662]: Failed password for invalid user support from 192.0.2.111 port 60145 ssh2
+Nov 24 16:17:03 bastion-01 sshd[9836]: Invalid user user from 192.0.2.111 port 58735
+Nov 24 16:17:05 bastion-01 sshd[9836]: Failed password for invalid user user from 192.0.2.111 port 58735 ssh2
+Nov 24 16:17:16 bastion-01 sshd[23061]: Invalid user postgres from 192.0.2.111 port 49855
+Nov 24 16:17:18 bastion-01 sshd[23061]: Failed password for invalid user postgres from 192.0.2.111 port 49855 ssh2
+Nov 24 16:23:00 bastion-01 sshd[20260]: Accepted publickey for deploy from 198.51.100.12 port 60580 ssh2
+Nov 24 17:02:00 bastion-01 sshd[10647]: Accepted publickey for backup from 198.51.100.31 port 51322 ssh2
+Nov 24 17:24:40 bastion-01 sshd[28435]: Failed password for backup from 198.51.100.31 port 36548 ssh2
+Nov 24 17:25:00 bastion-01 sshd[27539]: Accepted publickey for backup from 198.51.100.31 port 47528 ssh2
+Nov 24 17:33:00 bastion-01 sshd[11461]: Invalid user postgres from 203.0.113.135 port 42734
+Nov 24 17:33:02 bastion-01 sshd[11461]: Failed password for invalid user postgres from 203.0.113.135 port 42734 ssh2
+Nov 24 18:15:00 bastion-01 sshd[8287]: Invalid user postgres from 192.0.2.70 port 39885
+Nov 24 18:15:02 bastion-01 sshd[8287]: Failed password for invalid user postgres from 192.0.2.70 port 39885 ssh2
+Nov 24 18:15:05 bastion-01 sshd[56597]: Invalid user test from 192.0.2.70 port 42340
+Nov 24 18:15:07 bastion-01 sshd[56597]: Failed password for invalid user test from 192.0.2.70 port 42340 ssh2
+Nov 24 18:20:00 bastion-01 sshd[60833]: Invalid user git from 192.0.2.195 port 37718
+Nov 24 18:20:02 bastion-01 sshd[60833]: Failed password for invalid user git from 192.0.2.195 port 37718 ssh2
+Nov 24 18:20:11 bastion-01 sshd[48850]: Invalid user ubuntu from 192.0.2.195 port 41267
+Nov 24 18:20:13 bastion-01 sshd[48850]: Failed password for invalid user ubuntu from 192.0.2.195 port 41267 ssh2
+Nov 24 18:21:00 bastion-01 sshd[44230]: Invalid user pi from 192.0.2.8 port 44033
+Nov 24 18:21:02 bastion-01 sshd[44230]: Failed password for invalid user pi from 192.0.2.8 port 44033 ssh2
+Nov 24 18:28:00 bastion-01 sshd[54191]: Invalid user oracle from 203.0.113.20 port 41423
+Nov 24 18:28:02 bastion-01 sshd[54191]: Failed password for invalid user oracle from 203.0.113.20 port 41423 ssh2
+Nov 24 18:28:10 bastion-01 sshd[10144]: Failed password for admin from 203.0.113.20 port 38333 ssh2
+Nov 24 18:28:14 bastion-01 sshd[31113]: Invalid user git from 203.0.113.20 port 44333
+Nov 24 18:28:16 bastion-01 sshd[31113]: Failed password for invalid user git from 203.0.113.20 port 44333 ssh2
+Nov 24 18:28:21 bastion-01 sshd[49813]: Failed password for admin from 203.0.113.20 port 37717 ssh2
+Nov 24 19:40:00 bastion-01 sshd[57089]: Invalid user postgres from 203.0.113.34 port 36925
+Nov 24 19:40:02 bastion-01 sshd[57089]: Failed password for invalid user postgres from 203.0.113.34 port 36925 ssh2
+Nov 24 19:40:07 bastion-01 sshd[35711]: Invalid user pi from 203.0.113.34 port 42465
+Nov 24 19:40:09 bastion-01 sshd[35711]: Failed password for invalid user pi from 203.0.113.34 port 42465 ssh2
+Nov 24 19:40:22 bastion-01 sshd[36961]: Invalid user oracle from 203.0.113.34 port 46036
+Nov 24 19:40:24 bastion-01 sshd[36961]: Failed password for invalid user oracle from 203.0.113.34 port 46036 ssh2
+Nov 24 19:40:30 bastion-01 sshd[52982]: Invalid user git from 203.0.113.34 port 43343
+Nov 24 19:40:32 bastion-01 sshd[52982]: Failed password for invalid user git from 203.0.113.34 port 43343 ssh2
+Nov 24 22:33:00 bastion-01 sshd[27954]: Invalid user user from 203.0.113.242 port 60042
+Nov 24 22:33:02 bastion-01 sshd[27954]: Failed password for invalid user user from 203.0.113.242 port 60042 ssh2
+Nov 24 22:33:08 bastion-01 sshd[31772]: Failed password for root from 203.0.113.242 port 46915 ssh2
+Nov 24 22:33:11 bastion-01 sshd[44310]: Invalid user pi from 203.0.113.242 port 44724
+Nov 24 22:33:13 bastion-01 sshd[44310]: Failed password for invalid user pi from 203.0.113.242 port 44724 ssh2
+Nov 25 00:37:00 bastion-01 sshd[58565]: Invalid user support from 203.0.113.189 port 59632
+Nov 25 00:37:02 bastion-01 sshd[58565]: Failed password for invalid user support from 203.0.113.189 port 59632 ssh2
+Nov 25 00:37:06 bastion-01 sshd[53341]: Failed password for root from 203.0.113.189 port 42079 ssh2
+Nov 25 00:37:10 bastion-01 sshd[13546]: Invalid user test from 203.0.113.189 port 42340
+Nov 25 00:37:12 bastion-01 sshd[13546]: Failed password for invalid user test from 203.0.113.189 port 42340 ssh2
+Nov 25 00:37:21 bastion-01 sshd[37972]: Invalid user guest from 203.0.113.189 port 36551
+Nov 25 00:37:23 bastion-01 sshd[37972]: Failed password for invalid user guest from 203.0.113.189 port 36551 ssh2
+Nov 25 01:19:00 bastion-01 sshd[47470]: Invalid user test from 203.0.113.126 port 37458
+Nov 25 01:19:02 bastion-01 sshd[47470]: Failed password for invalid user test from 203.0.113.126 port 37458 ssh2
+Nov 25 02:04:00 bastion-01 sshd[54766]: Failed password for root from 203.0.113.45 port 51213 ssh2
+Nov 25 02:04:11 bastion-01 sshd[12721]: Failed password for root from 203.0.113.45 port 49752 ssh2
+Nov 25 02:04:22 bastion-01 sshd[33847]: Failed password for root from 203.0.113.45 port 56174 ssh2
+Nov 25 02:04:33 bastion-01 sshd[24351]: Failed password for root from 203.0.113.45 port 35393 ssh2
+Nov 25 02:04:44 bastion-01 sshd[46033]: Failed password for root from 203.0.113.45 port 41533 ssh2
+Nov 25 02:04:55 bastion-01 sshd[55655]: Failed password for root from 203.0.113.45 port 53125 ssh2
+Nov 25 02:05:06 bastion-01 sshd[7756]: Failed password for root from 203.0.113.45 port 51080 ssh2
+Nov 25 02:05:17 bastion-01 sshd[26869]: Failed password for root from 203.0.113.45 port 37029 ssh2
+Nov 25 02:05:28 bastion-01 sshd[9342]: Failed password for root from 203.0.113.45 port 36450 ssh2
+Nov 25 02:05:39 bastion-01 sshd[55945]: Failed password for root from 203.0.113.45 port 34089 ssh2
+Nov 25 02:05:50 bastion-01 sshd[13087]: Failed password for root from 203.0.113.45 port 51424 ssh2
+Nov 25 02:06:01 bastion-01 sshd[7449]: Failed password for root from 203.0.113.45 port 56229 ssh2
+Nov 25 02:06:12 bastion-01 sshd[18318]: Failed password for root from 203.0.113.45 port 57667 ssh2
+Nov 25 02:06:23 bastion-01 sshd[31012]: Failed password for root from 203.0.113.45 port 60273 ssh2
+Nov 25 02:06:34 bastion-01 sshd[21690]: Failed password for root from 203.0.113.45 port 46731 ssh2
+Nov 25 02:06:45 bastion-01 sshd[55913]: Failed password for root from 203.0.113.45 port 47460 ssh2
+Nov 25 02:06:56 bastion-01 sshd[37270]: Failed password for root from 203.0.113.45 port 50667 ssh2
+Nov 25 02:07:07 bastion-01 sshd[25877]: Failed password for root from 203.0.113.45 port 47995 ssh2
+Nov 25 02:07:18 bastion-01 sshd[46183]: Failed password for root from 203.0.113.45 port 35865 ssh2
+Nov 25 02:07:29 bastion-01 sshd[14880]: Failed password for root from 203.0.113.45 port 38337 ssh2
+Nov 25 02:07:40 bastion-01 sshd[14566]: Failed password for root from 203.0.113.45 port 48850 ssh2
+Nov 25 02:07:51 bastion-01 sshd[15717]: Failed password for root from 203.0.113.45 port 50981 ssh2
+Nov 25 02:08:02 bastion-01 sshd[2500]: Failed password for root from 203.0.113.45 port 56783 ssh2
+Nov 25 02:08:13 bastion-01 sshd[25000]: Failed password for root from 203.0.113.45 port 51256 ssh2
+Nov 25 02:08:24 bastion-01 sshd[44735]: Failed password for root from 203.0.113.45 port 34328 ssh2
+Nov 25 02:08:35 bastion-01 sshd[7641]: Failed password for root from 203.0.113.45 port 46257 ssh2
+Nov 25 02:08:46 bastion-01 sshd[47315]: Failed password for root from 203.0.113.45 port 54798 ssh2
+Nov 25 02:08:57 bastion-01 sshd[46489]: Failed password for root from 203.0.113.45 port 51635 ssh2
+Nov 25 02:09:08 bastion-01 sshd[36456]: Failed password for root from 203.0.113.45 port 55146 ssh2
+Nov 25 02:09:19 bastion-01 sshd[4961]: Failed password for root from 203.0.113.45 port 57211 ssh2
+Nov 25 02:09:30 bastion-01 sshd[39288]: Failed password for root from 203.0.113.45 port 40853 ssh2
+Nov 25 02:09:41 bastion-01 sshd[26954]: Failed password for root from 203.0.113.45 port 40804 ssh2
+Nov 25 02:09:52 bastion-01 sshd[11735]: Failed password for root from 203.0.113.45 port 53685 ssh2
+Nov 25 02:10:03 bastion-01 sshd[1880]: Failed password for root from 203.0.113.45 port 35534 ssh2
+Nov 25 02:10:14 bastion-01 sshd[11951]: Failed password for root from 203.0.113.45 port 46100 ssh2
+Nov 25 02:10:25 bastion-01 sshd[19672]: Failed password for root from 203.0.113.45 port 39114 ssh2
+Nov 25 02:10:36 bastion-01 sshd[57012]: Failed password for root from 203.0.113.45 port 55103 ssh2
+Nov 25 02:10:47 bastion-01 sshd[32241]: Failed password for root from 203.0.113.45 port 36461 ssh2
+Nov 25 02:10:58 bastion-01 sshd[21573]: Failed password for root from 203.0.113.45 port 52710 ssh2
+Nov 25 02:11:09 bastion-01 sshd[29619]: Failed password for root from 203.0.113.45 port 59110 ssh2
+Nov 25 02:11:20 bastion-01 sshd[44572]: Failed password for root from 203.0.113.45 port 38353 ssh2
+Nov 25 02:11:31 bastion-01 sshd[43472]: Failed password for root from 203.0.113.45 port 34386 ssh2
+Nov 25 02:11:42 bastion-01 sshd[7878]: Failed password for root from 203.0.113.45 port 54831 ssh2
+Nov 25 02:11:53 bastion-01 sshd[49755]: Failed password for root from 203.0.113.45 port 52195 ssh2
+Nov 25 02:12:04 bastion-01 sshd[11192]: Failed password for root from 203.0.113.45 port 35389 ssh2
+Nov 25 02:12:15 bastion-01 sshd[21699]: Failed password for root from 203.0.113.45 port 35470 ssh2
+Nov 25 02:12:26 bastion-01 sshd[60466]: Failed password for root from 203.0.113.45 port 50607 ssh2
+Nov 25 02:12:37 bastion-01 sshd[57405]: Failed password for root from 203.0.113.45 port 55272 ssh2
+Nov 25 02:12:48 bastion-01 sshd[15729]: Failed password for root from 203.0.113.45 port 48021 ssh2
+Nov 25 02:12:59 bastion-01 sshd[39524]: Failed password for root from 203.0.113.45 port 59063 ssh2
+Nov 25 02:13:10 bastion-01 sshd[20235]: Failed password for root from 203.0.113.45 port 37895 ssh2
+Nov 25 02:13:21 bastion-01 sshd[55739]: Failed password for root from 203.0.113.45 port 57817 ssh2
+Nov 25 02:13:32 bastion-01 sshd[36620]: Failed password for root from 203.0.113.45 port 51514 ssh2
+Nov 25 02:13:43 bastion-01 sshd[52423]: Failed password for root from 203.0.113.45 port 37787 ssh2
+Nov 25 02:13:54 bastion-01 sshd[44166]: Failed password for root from 203.0.113.45 port 50770 ssh2
+Nov 25 02:14:05 bastion-01 sshd[34474]: Failed password for root from 203.0.113.45 port 48035 ssh2
+Nov 25 02:14:16 bastion-01 sshd[30831]: Failed password for root from 203.0.113.45 port 49754 ssh2
+Nov 25 02:14:27 bastion-01 sshd[2314]: Failed password for root from 203.0.113.45 port 44297 ssh2
+Nov 25 02:14:38 bastion-01 sshd[12067]: Failed password for root from 203.0.113.45 port 37947 ssh2
+Nov 25 02:14:49 bastion-01 sshd[30122]: Failed password for root from 203.0.113.45 port 33270 ssh2
+Nov 25 02:15:00 bastion-01 sshd[42010]: Failed password for root from 203.0.113.45 port 49264 ssh2
+Nov 25 02:15:11 bastion-01 sshd[43649]: Failed password for root from 203.0.113.45 port 38076 ssh2
+Nov 25 02:15:22 bastion-01 sshd[16677]: Failed password for root from 203.0.113.45 port 55839 ssh2
+Nov 25 02:15:33 bastion-01 sshd[58875]: Failed password for root from 203.0.113.45 port 44251 ssh2
+Nov 25 02:15:44 bastion-01 sshd[22218]: Failed password for root from 203.0.113.45 port 49082 ssh2
+Nov 25 02:15:55 bastion-01 sshd[19131]: Failed password for root from 203.0.113.45 port 35698 ssh2
+Nov 25 02:16:06 bastion-01 sshd[14297]: Failed password for root from 203.0.113.45 port 38867 ssh2
+Nov 25 02:16:17 bastion-01 sshd[21147]: Failed password for root from 203.0.113.45 port 47109 ssh2
+Nov 25 02:16:28 bastion-01 sshd[9688]: Failed password for root from 203.0.113.45 port 54428 ssh2
+Nov 25 02:16:39 bastion-01 sshd[25993]: Failed password for root from 203.0.113.45 port 34903 ssh2
+Nov 25 02:16:50 bastion-01 sshd[2675]: Failed password for root from 203.0.113.45 port 42204 ssh2
+Nov 25 02:17:01 bastion-01 sshd[59152]: Failed password for root from 203.0.113.45 port 33644 ssh2
+Nov 25 02:17:12 bastion-01 sshd[1433]: Failed password for root from 203.0.113.45 port 57762 ssh2
+Nov 25 02:17:23 bastion-01 sshd[14228]: Failed password for root from 203.0.113.45 port 56224 ssh2
+Nov 25 02:17:34 bastion-01 sshd[6817]: Failed password for root from 203.0.113.45 port 50364 ssh2
+Nov 25 02:17:45 bastion-01 sshd[33403]: Failed password for root from 203.0.113.45 port 54679 ssh2
+Nov 25 02:17:56 bastion-01 sshd[27328]: Failed password for root from 203.0.113.45 port 53450 ssh2
+Nov 25 02:18:07 bastion-01 sshd[56334]: Failed password for root from 203.0.113.45 port 39259 ssh2
+Nov 25 02:18:18 bastion-01 sshd[6353]: Failed password for root from 203.0.113.45 port 44361 ssh2
+Nov 25 02:18:29 bastion-01 sshd[51527]: Failed password for root from 203.0.113.45 port 59384 ssh2
+Nov 25 02:18:40 bastion-01 sshd[29476]: Failed password for root from 203.0.113.45 port 40340 ssh2
+Nov 25 02:18:51 bastion-01 sshd[27010]: Failed password for root from 203.0.113.45 port 47230 ssh2
+Nov 25 02:19:02 bastion-01 sshd[19547]: Failed password for root from 203.0.113.45 port 33169 ssh2
+Nov 25 02:19:13 bastion-01 sshd[13752]: Failed password for root from 203.0.113.45 port 57990 ssh2
+Nov 25 02:19:24 bastion-01 sshd[9539]: Failed password for root from 203.0.113.45 port 33188 ssh2
+Nov 25 02:19:35 bastion-01 sshd[28432]: Failed password for root from 203.0.113.45 port 47497 ssh2
+Nov 25 02:19:46 bastion-01 sshd[5269]: Failed password for root from 203.0.113.45 port 38318 ssh2
+Nov 25 02:19:57 bastion-01 sshd[42268]: Failed password for root from 203.0.113.45 port 48857 ssh2
+Nov 25 02:20:08 bastion-01 sshd[41296]: Failed password for root from 203.0.113.45 port 57009 ssh2
+Nov 25 02:20:19 bastion-01 sshd[28124]: Failed password for root from 203.0.113.45 port 46243 ssh2
+Nov 25 02:20:30 bastion-01 sshd[27083]: Failed password for root from 203.0.113.45 port 43496 ssh2
+Nov 25 02:20:41 bastion-01 sshd[23876]: Failed password for root from 203.0.113.45 port 41604 ssh2
+Nov 25 02:20:52 bastion-01 sshd[1898]: Failed password for root from 203.0.113.45 port 37596 ssh2
+Nov 25 02:21:03 bastion-01 sshd[28676]: Failed password for root from 203.0.113.45 port 36164 ssh2
+Nov 25 02:21:14 bastion-01 sshd[2295]: Failed password for root from 203.0.113.45 port 39275 ssh2
+Nov 25 02:21:25 bastion-01 sshd[40333]: Failed password for root from 203.0.113.45 port 49673 ssh2
+Nov 25 02:42:00 bastion-01 sshd[9068]: Invalid user oracle from 203.0.113.191 port 57172
+Nov 25 02:42:02 bastion-01 sshd[9068]: Failed password for invalid user oracle from 203.0.113.191 port 57172 ssh2
+Nov 25 02:42:04 bastion-01 sshd[14592]: Invalid user oracle from 203.0.113.191 port 38930
+Nov 25 02:42:06 bastion-01 sshd[14592]: Failed password for invalid user oracle from 203.0.113.191 port 38930 ssh2
+Nov 25 02:42:08 bastion-01 sshd[43437]: Failed password for root from 203.0.113.191 port 40979 ssh2
+Nov 25 02:42:18 bastion-01 sshd[28581]: Invalid user postgres from 203.0.113.191 port 44794
+Nov 25 02:42:20 bastion-01 sshd[28581]: Failed password for invalid user postgres from 203.0.113.191 port 44794 ssh2
+Nov 25 03:03:00 bastion-01 sshd[43154]: Invalid user test from 192.0.2.84 port 42857
+Nov 25 03:03:02 bastion-01 sshd[43154]: Failed password for invalid user test from 192.0.2.84 port 42857 ssh2
+Nov 25 03:03:04 bastion-01 sshd[35898]: Invalid user guest from 192.0.2.84 port 44677
+Nov 25 03:03:06 bastion-01 sshd[35898]: Failed password for invalid user guest from 192.0.2.84 port 44677 ssh2
+Nov 25 03:03:18 bastion-01 sshd[37747]: Invalid user git from 192.0.2.84 port 38500
+Nov 25 03:03:20 bastion-01 sshd[37747]: Failed password for invalid user git from 192.0.2.84 port 38500 ssh2
+Nov 25 04:43:00 bastion-01 sshd[49362]: Invalid user test from 192.0.2.203 port 50397
+Nov 25 04:43:02 bastion-01 sshd[49362]: Failed password for invalid user test from 192.0.2.203 port 50397 ssh2
+Nov 25 04:43:05 bastion-01 sshd[32847]: Invalid user oracle from 192.0.2.203 port 59794
+Nov 25 04:43:07 bastion-01 sshd[32847]: Failed password for invalid user oracle from 192.0.2.203 port 59794 ssh2
+Nov 25 06:14:00 bastion-01 sshd[56184]: Invalid user ubuntu from 192.0.2.116 port 54979
+Nov 25 06:14:02 bastion-01 sshd[56184]: Failed password for invalid user ubuntu from 192.0.2.116 port 54979 ssh2
+Nov 25 07:03:00 bastion-01 sshd[51446]: Invalid user ftp from 203.0.113.153 port 50765
+Nov 25 07:03:02 bastion-01 sshd[51446]: Failed password for invalid user ftp from 203.0.113.153 port 50765 ssh2
+Nov 25 07:49:00 bastion-01 sshd[16729]: Invalid user pi from 203.0.113.130 port 59619
+Nov 25 07:49:02 bastion-01 sshd[16729]: Failed password for invalid user pi from 203.0.113.130 port 59619 ssh2
+Nov 25 07:55:00 bastion-01 sshd[26140]: Invalid user guest from 192.0.2.143 port 60099
+Nov 25 07:55:02 bastion-01 sshd[26140]: Failed password for invalid user guest from 192.0.2.143 port 60099 ssh2
+Nov 25 08:00:00 bastion-01 sshd[57661]: Failed password for root from 203.0.113.182 port 43943 ssh2
+Nov 25 08:00:07 bastion-01 sshd[10957]: Invalid user ubuntu from 203.0.113.182 port 58741
+Nov 25 08:00:09 bastion-01 sshd[10957]: Failed password for invalid user ubuntu from 203.0.113.182 port 58741 ssh2
+Nov 25 08:00:09 bastion-01 sshd[13931]: Invalid user postgres from 203.0.113.182 port 42093
+Nov 25 08:00:11 bastion-01 sshd[13931]: Failed password for invalid user postgres from 203.0.113.182 port 42093 ssh2
+Nov 25 08:00:18 bastion-01 sshd[37590]: Failed password for root from 203.0.113.182 port 58552 ssh2
+Nov 25 08:48:00 bastion-01 sshd[60310]: Accepted publickey for alice from 198.51.100.7 port 40270 ssh2
+Nov 25 09:08:40 bastion-01 sshd[49115]: Failed password for deploy from 198.51.100.12 port 39078 ssh2
+Nov 25 09:09:00 bastion-01 sshd[31400]: Accepted publickey for deploy from 198.51.100.12 port 57268 ssh2
+Nov 25 10:04:00 bastion-01 sshd[24101]: Invalid user ubuntu from 192.0.2.172 port 59713
+Nov 25 10:04:02 bastion-01 sshd[24101]: Failed password for invalid user ubuntu from 192.0.2.172 port 59713 ssh2
+Nov 25 10:10:00 bastion-01 sshd[30635]: Accepted publickey for ci from 198.51.100.20 port 34483 ssh2
+Nov 25 10:18:00 bastion-01 sshd[55792]: Invalid user guest from 203.0.113.7 port 55506
+Nov 25 10:18:02 bastion-01 sshd[55792]: Failed password for invalid user guest from 203.0.113.7 port 55506 ssh2
+Nov 25 10:18:05 bastion-01 sshd[44539]: Invalid user guest from 203.0.113.7 port 38273
+Nov 25 10:18:07 bastion-01 sshd[44539]: Failed password for invalid user guest from 203.0.113.7 port 38273 ssh2
+Nov 25 10:18:20 bastion-01 sshd[23986]: Invalid user git from 203.0.113.7 port 49516
+Nov 25 10:18:21 bastion-01 sshd[33193]: Invalid user oracle from 203.0.113.7 port 47884
+Nov 25 10:18:22 bastion-01 sshd[23986]: Failed password for invalid user git from 203.0.113.7 port 49516 ssh2
+Nov 25 10:18:23 bastion-01 sshd[33193]: Failed password for invalid user oracle from 203.0.113.7 port 47884 ssh2
+Nov 25 11:38:00 bastion-01 sshd[27825]: Invalid user user from 192.0.2.150 port 33834
+Nov 25 11:38:02 bastion-01 sshd[27825]: Failed password for invalid user user from 192.0.2.150 port 33834 ssh2
+Nov 25 11:38:03 bastion-01 sshd[41059]: Invalid user git from 192.0.2.150 port 51423
+Nov 25 11:38:05 bastion-01 sshd[41059]: Failed password for invalid user git from 192.0.2.150 port 51423 ssh2
+Nov 25 12:53:00 bastion-01 sshd[14747]: Invalid user git from 203.0.113.47 port 40158
+Nov 25 12:53:02 bastion-01 sshd[14747]: Failed password for invalid user git from 203.0.113.47 port 40158 ssh2
+Nov 25 12:53:03 bastion-01 sshd[44064]: Invalid user postgres from 203.0.113.47 port 43177
+Nov 25 12:53:05 bastion-01 sshd[44064]: Failed password for invalid user postgres from 203.0.113.47 port 43177 ssh2
+Nov 25 12:53:20 bastion-01 sshd[40988]: Invalid user ftp from 203.0.113.47 port 54539
+Nov 25 12:53:22 bastion-01 sshd[40988]: Failed password for invalid user ftp from 203.0.113.47 port 54539 ssh2
+Nov 25 13:52:00 bastion-01 sshd[60850]: Accepted publickey for backup from 198.51.100.31 port 54816 ssh2
+Nov 25 14:04:00 bastion-01 sshd[11300]: Accepted publickey for ci from 198.51.100.20 port 33204 ssh2
+Nov 25 14:56:00 bastion-01 sshd[11986]: Invalid user support from 192.0.2.69 port 49073
+Nov 25 14:56:02 bastion-01 sshd[11986]: Failed password for invalid user support from 192.0.2.69 port 49073 ssh2
+Nov 25 14:56:10 bastion-01 sshd[9077]: Invalid user guest from 192.0.2.69 port 45680
+Nov 25 14:56:12 bastion-01 sshd[9077]: Failed password for invalid user guest from 192.0.2.69 port 45680 ssh2
+Nov 25 14:56:15 bastion-01 sshd[60896]: Failed password for admin from 192.0.2.69 port 37501 ssh2
+Nov 25 14:56:22 bastion-01 sshd[11153]: Invalid user user from 192.0.2.69 port 53217
+Nov 25 14:56:24 bastion-01 sshd[11153]: Failed password for invalid user user from 192.0.2.69 port 53217 ssh2
+Nov 25 15:10:00 bastion-01 sshd[27085]: Accepted publickey for deploy from 198.51.100.12 port 38307 ssh2
+Nov 25 15:36:00 bastion-01 sshd[55239]: Invalid user guest from 192.0.2.128 port 43864
+Nov 25 15:36:02 bastion-01 sshd[55239]: Failed password for invalid user guest from 192.0.2.128 port 43864 ssh2
+Nov 25 15:36:04 bastion-01 sshd[25556]: Invalid user user from 192.0.2.128 port 56065
+Nov 25 15:36:06 bastion-01 sshd[25556]: Failed password for invalid user user from 192.0.2.128 port 56065 ssh2
+Nov 25 15:36:22 bastion-01 sshd[23038]: Invalid user ftp from 192.0.2.128 port 36118
+Nov 25 15:36:24 bastion-01 sshd[23038]: Failed password for invalid user ftp from 192.0.2.128 port 36118 ssh2
+Nov 25 15:55:00 bastion-01 sshd[38673]: Invalid user support from 192.0.2.228 port 44142
+Nov 25 15:55:02 bastion-01 sshd[38673]: Failed password for invalid user support from 192.0.2.228 port 44142 ssh2
+Nov 25 16:08:00 bastion-01 sshd[56807]: Accepted publickey for deploy from 198.51.100.12 port 36000 ssh2
+Nov 25 16:10:00 bastion-01 sshd[22079]: Accepted publickey for ci from 198.51.100.20 port 53926 ssh2
+Nov 25 16:29:00 bastion-01 sshd[41848]: Invalid user postgres from 192.0.2.125 port 51239
+Nov 25 16:29:02 bastion-01 sshd[41848]: Failed password for invalid user postgres from 192.0.2.125 port 51239 ssh2
+Nov 25 16:50:00 bastion-01 sshd[28094]: Accepted publickey for ci from 198.51.100.20 port 44863 ssh2
+Nov 25 17:02:40 bastion-01 sshd[35671]: Failed password for backup from 198.51.100.31 port 56562 ssh2
+Nov 25 17:03:00 bastion-01 sshd[44863]: Accepted publickey for backup from 198.51.100.31 port 38626 ssh2
+Nov 25 18:39:00 bastion-01 sshd[12248]: Invalid user postgres from 203.0.113.230 port 60191
+Nov 25 18:39:02 bastion-01 sshd[12248]: Failed password for invalid user postgres from 203.0.113.230 port 60191 ssh2
+Nov 25 19:38:00 bastion-01 sshd[11258]: Invalid user oracle from 203.0.113.247 port 59332
+Nov 25 19:38:02 bastion-01 sshd[11258]: Failed password for invalid user oracle from 203.0.113.247 port 59332 ssh2
+Nov 25 19:38:07 bastion-01 sshd[46076]: Invalid user oracle from 203.0.113.247 port 35338
+Nov 25 19:38:09 bastion-01 sshd[46076]: Failed password for invalid user oracle from 203.0.113.247 port 35338 ssh2
+Nov 25 19:50:00 bastion-01 sshd[12339]: Invalid user oracle from 203.0.113.10 port 42064
+Nov 25 19:50:02 bastion-01 sshd[12339]: Failed password for invalid user oracle from 203.0.113.10 port 42064 ssh2
+Nov 25 19:50:07 bastion-01 sshd[27012]: Invalid user user from 203.0.113.10 port 49787
+Nov 25 19:50:09 bastion-01 sshd[27012]: Failed password for invalid user user from 203.0.113.10 port 49787 ssh2
+Nov 25 19:50:16 bastion-01 sshd[23643]: Invalid user test from 203.0.113.10 port 40294
+Nov 25 19:50:18 bastion-01 sshd[23643]: Failed password for invalid user test from 203.0.113.10 port 40294 ssh2
+Nov 25 19:50:33 bastion-01 sshd[40015]: Invalid user guest from 203.0.113.10 port 35915
+Nov 25 19:50:35 bastion-01 sshd[40015]: Failed password for invalid user guest from 203.0.113.10 port 35915 ssh2
+Nov 25 19:58:00 bastion-01 sshd[36748]: Invalid user git from 203.0.113.35 port 35361
+Nov 25 19:58:02 bastion-01 sshd[36748]: Failed password for invalid user git from 203.0.113.35 port 35361 ssh2
+Nov 25 19:58:08 bastion-01 sshd[31721]: Invalid user user from 203.0.113.35 port 44583
+Nov 25 19:58:10 bastion-01 sshd[31721]: Failed password for invalid user user from 203.0.113.35 port 44583 ssh2
+Nov 25 19:58:22 bastion-01 sshd[30035]: Invalid user user from 203.0.113.35 port 33406
+Nov 25 19:58:24 bastion-01 sshd[30035]: Failed password for invalid user user from 203.0.113.35 port 33406 ssh2
+Nov 25 20:00:00 bastion-01 sshd[38966]: Invalid user postgres from 203.0.113.118 port 53066
+Nov 25 20:00:02 bastion-01 sshd[38966]: Failed password for invalid user postgres from 203.0.113.118 port 53066 ssh2
+Nov 25 20:02:00 bastion-01 sshd[30358]: Invalid user ftp from 192.0.2.221 port 60314
+Nov 25 20:02:02 bastion-01 sshd[30358]: Failed password for invalid user ftp from 192.0.2.221 port 60314 ssh2
+Nov 25 20:02:04 bastion-01 sshd[3153]: Failed password for root from 192.0.2.221 port 47103 ssh2
+Nov 25 20:02:10 bastion-01 sshd[21068]: Invalid user ftp from 192.0.2.221 port 41302
+Nov 25 20:02:12 bastion-01 sshd[21068]: Failed password for invalid user ftp from 192.0.2.221 port 41302 ssh2
+Nov 25 20:02:12 bastion-01 sshd[4600]: Invalid user ubuntu from 192.0.2.221 port 34634
+Nov 25 20:02:14 bastion-01 sshd[4600]: Failed password for invalid user ubuntu from 192.0.2.221 port 34634 ssh2
+Nov 25 21:38:00 bastion-01 sshd[20890]: Invalid user postgres from 203.0.113.213 port 41849
+Nov 25 21:38:02 bastion-01 sshd[20890]: Failed password for invalid user postgres from 203.0.113.213 port 41849 ssh2
+Nov 25 21:38:10 bastion-01 sshd[15617]: Invalid user postgres from 203.0.113.213 port 54268
+Nov 25 21:38:12 bastion-01 sshd[15617]: Failed password for invalid user postgres from 203.0.113.213 port 54268 ssh2
+Nov 25 21:38:14 bastion-01 sshd[48608]: Invalid user oracle from 203.0.113.213 port 55567
+Nov 25 21:38:15 bastion-01 sshd[15933]: Invalid user git from 203.0.113.213 port 53834
+Nov 25 21:38:16 bastion-01 sshd[48608]: Failed password for invalid user oracle from 203.0.113.213 port 55567 ssh2
+Nov 25 21:38:17 bastion-01 sshd[15933]: Failed password for invalid user git from 203.0.113.213 port 53834 ssh2
+Nov 25 23:13:00 bastion-01 sshd[52561]: Invalid user pi from 192.0.2.148 port 49623
+Nov 25 23:13:02 bastion-01 sshd[52561]: Failed password for invalid user pi from 192.0.2.148 port 49623 ssh2
+Nov 25 23:24:00 bastion-01 sshd[19104]: Invalid user pi from 192.0.2.11 port 48148
+Nov 25 23:24:02 bastion-01 sshd[19104]: Failed password for invalid user pi from 192.0.2.11 port 48148 ssh2
+Nov 25 23:24:09 bastion-01 sshd[19991]: Failed password for admin from 192.0.2.11 port 56896 ssh2
+Nov 25 23:24:16 bastion-01 sshd[9764]: Invalid user test from 192.0.2.11 port 54299
+Nov 25 23:24:18 bastion-01 sshd[9764]: Failed password for invalid user test from 192.0.2.11 port 54299 ssh2
+Nov 26 00:13:00 bastion-01 sshd[37396]: Invalid user support from 203.0.113.28 port 56341
+Nov 26 00:13:02 bastion-01 sshd[37396]: Failed password for invalid user support from 203.0.113.28 port 56341 ssh2
+Nov 26 00:13:06 bastion-01 sshd[33472]: Failed password for root from 203.0.113.28 port 56320 ssh2
+Nov 26 00:13:12 bastion-01 sshd[43600]: Failed password for root from 203.0.113.28 port 54450 ssh2
+Nov 26 05:12:00 bastion-01 sshd[58554]: Invalid user guest from 203.0.113.176 port 56418
+Nov 26 05:12:02 bastion-01 sshd[58554]: Failed password for invalid user guest from 203.0.113.176 port 56418 ssh2
+Nov 26 05:48:00 bastion-01 sshd[35679]: Failed password for root from 203.0.113.13 port 58342 ssh2
+Nov 26 08:10:00 bastion-01 sshd[12855]: Invalid user test from 203.0.113.25 port 38052
+Nov 26 08:10:02 bastion-01 sshd[12855]: Failed password for invalid user test from 203.0.113.25 port 38052 ssh2
+Nov 26 08:53:00 bastion-01 sshd[54225]: Invalid user support from 192.0.2.205 port 44021
+Nov 26 08:53:02 bastion-01 sshd[54225]: Failed password for invalid user support from 192.0.2.205 port 44021 ssh2
+Nov 26 08:53:05 bastion-01 sshd[15571]: Invalid user guest from 192.0.2.205 port 42890
+Nov 26 08:53:07 bastion-01 sshd[15571]: Failed password for invalid user guest from 192.0.2.205 port 42890 ssh2
+Nov 26 08:53:12 bastion-01 sshd[32545]: Failed password for root from 192.0.2.205 port 47379 ssh2
+Nov 26 09:27:00 bastion-01 sshd[25204]: Invalid user pi from 203.0.113.121 port 46811
+Nov 26 09:27:02 bastion-01 sshd[25204]: Failed password for invalid user pi from 203.0.113.121 port 46811 ssh2
+Nov 26 09:27:03 bastion-01 sshd[60581]: Invalid user guest from 203.0.113.121 port 36853
+Nov 26 09:27:05 bastion-01 sshd[60581]: Failed password for invalid user guest from 203.0.113.121 port 36853 ssh2
+Nov 26 09:27:06 bastion-01 sshd[25944]: Invalid user pi from 203.0.113.121 port 59588
+Nov 26 09:27:08 bastion-01 sshd[25944]: Failed password for invalid user pi from 203.0.113.121 port 59588 ssh2
+Nov 26 09:35:00 bastion-01 sshd[17943]: Invalid user test from 192.0.2.134 port 52676
+Nov 26 09:35:02 bastion-01 sshd[17943]: Failed password for invalid user test from 192.0.2.134 port 52676 ssh2
+Nov 26 09:35:10 bastion-01 sshd[13452]: Invalid user git from 192.0.2.134 port 37282
+Nov 26 09:35:12 bastion-01 sshd[13452]: Failed password for invalid user git from 192.0.2.134 port 37282 ssh2
+Nov 26 09:53:00 bastion-01 sshd[41686]: Failed password for admin from 192.0.2.187 port 35315 ssh2
+Nov 26 09:53:06 bastion-01 sshd[54905]: Invalid user user from 192.0.2.187 port 44925
+Nov 26 09:53:08 bastion-01 sshd[54905]: Failed password for invalid user user from 192.0.2.187 port 44925 ssh2
+Nov 26 09:53:20 bastion-01 sshd[42716]: Invalid user oracle from 192.0.2.187 port 58775
+Nov 26 09:53:21 bastion-01 sshd[17416]: Invalid user ubuntu from 192.0.2.187 port 60344
+Nov 26 09:53:22 bastion-01 sshd[42716]: Failed password for invalid user oracle from 192.0.2.187 port 58775 ssh2
+Nov 26 09:53:23 bastion-01 sshd[17416]: Failed password for invalid user ubuntu from 192.0.2.187 port 60344 ssh2
+Nov 26 10:03:00 bastion-01 sshd[5170]: Invalid user postgres from 203.0.113.216 port 36433
+Nov 26 10:03:02 bastion-01 sshd[5170]: Failed password for invalid user postgres from 203.0.113.216 port 36433 ssh2
+Nov 26 10:03:07 bastion-01 sshd[15244]: Invalid user guest from 203.0.113.216 port 52592
+Nov 26 10:03:09 bastion-01 sshd[15244]: Failed password for invalid user guest from 203.0.113.216 port 52592 ssh2
+Nov 26 10:03:14 bastion-01 sshd[28557]: Invalid user ftp from 203.0.113.216 port 58224
+Nov 26 10:03:16 bastion-01 sshd[28557]: Failed password for invalid user ftp from 203.0.113.216 port 58224 ssh2
+Nov 26 10:32:00 bastion-01 sshd[35530]: Failed password for root from 192.0.2.17 port 34058 ssh2
+Nov 26 10:32:03 bastion-01 sshd[46698]: Invalid user pi from 192.0.2.17 port 50722
+Nov 26 10:32:05 bastion-01 sshd[46698]: Failed password for invalid user pi from 192.0.2.17 port 50722 ssh2
+Nov 26 10:32:10 bastion-01 sshd[28915]: Invalid user pi from 192.0.2.17 port 48564
+Nov 26 10:32:12 bastion-01 sshd[28915]: Failed password for invalid user pi from 192.0.2.17 port 48564 ssh2
+Nov 26 10:34:00 bastion-01 sshd[26849]: Invalid user git from 203.0.113.31 port 44419
+Nov 26 10:34:02 bastion-01 sshd[26849]: Failed password for invalid user git from 203.0.113.31 port 44419 ssh2
+Nov 26 10:34:03 bastion-01 sshd[24158]: Invalid user test from 203.0.113.31 port 59511
+Nov 26 10:34:05 bastion-01 sshd[24158]: Failed password for invalid user test from 203.0.113.31 port 59511 ssh2
+Nov 26 10:34:06 bastion-01 sshd[31081]: Invalid user postgres from 203.0.113.31 port 34072
+Nov 26 10:34:08 bastion-01 sshd[31081]: Failed password for invalid user postgres from 203.0.113.31 port 34072 ssh2
+Nov 26 11:18:00 bastion-01 sshd[45611]: Invalid user pi from 192.0.2.115 port 49065
+Nov 26 11:18:02 bastion-01 sshd[45611]: Failed password for invalid user pi from 192.0.2.115 port 49065 ssh2
+Nov 26 11:18:04 bastion-01 sshd[1559]: Invalid user git from 192.0.2.115 port 51962
+Nov 26 11:18:06 bastion-01 sshd[1559]: Failed password for invalid user git from 192.0.2.115 port 51962 ssh2
+Nov 26 11:18:08 bastion-01 sshd[49812]: Invalid user test from 192.0.2.115 port 60079
+Nov 26 11:18:09 bastion-01 sshd[19709]: Invalid user ftp from 192.0.2.115 port 58329
+Nov 26 11:18:10 bastion-01 sshd[49812]: Failed password for invalid user test from 192.0.2.115 port 60079 ssh2
+Nov 26 11:18:11 bastion-01 sshd[19709]: Failed password for invalid user ftp from 192.0.2.115 port 58329 ssh2
+Nov 26 12:27:00 bastion-01 sshd[19535]: Invalid user test from 192.0.2.101 port 48561
+Nov 26 12:27:02 bastion-01 sshd[19535]: Failed password for invalid user test from 192.0.2.101 port 48561 ssh2
+Nov 26 12:27:04 bastion-01 sshd[6174]: Failed password for admin from 192.0.2.101 port 37395 ssh2
+Nov 26 12:27:08 bastion-01 sshd[48173]: Invalid user guest from 192.0.2.101 port 34553
+Nov 26 12:27:10 bastion-01 sshd[48173]: Failed password for invalid user guest from 192.0.2.101 port 34553 ssh2
+Nov 26 12:28:00 bastion-01 sshd[11703]: Accepted publickey for alice from 198.51.100.7 port 60726 ssh2
+Nov 26 13:05:00 bastion-01 sshd[4774]: Accepted publickey for ci from 198.51.100.20 port 40460 ssh2
+Nov 26 14:00:00 bastion-01 sshd[8729]: Invalid user oracle from 192.0.2.203 port 42806
+Nov 26 14:00:02 bastion-01 sshd[8729]: Failed password for invalid user oracle from 192.0.2.203 port 42806 ssh2
+Nov 26 14:00:11 bastion-01 sshd[42854]: Failed password for admin from 192.0.2.203 port 55790 ssh2
+Nov 26 14:11:40 bastion-01 sshd[23753]: Failed password for ci from 198.51.100.20 port 51125 ssh2
+Nov 26 14:12:00 bastion-01 sshd[4657]: Accepted publickey for ci from 198.51.100.20 port 41731 ssh2
+Nov 26 15:13:00 bastion-01 sshd[23586]: Invalid user support from 203.0.113.40 port 46027
+Nov 26 15:13:02 bastion-01 sshd[23586]: Failed password for invalid user support from 203.0.113.40 port 46027 ssh2
+Nov 26 15:13:06 bastion-01 sshd[38596]: Invalid user guest from 203.0.113.40 port 53874
+Nov 26 15:13:07 bastion-01 sshd[39583]: Invalid user pi from 203.0.113.40 port 41656
+Nov 26 15:13:08 bastion-01 sshd[38596]: Failed password for invalid user guest from 203.0.113.40 port 53874 ssh2
+Nov 26 15:13:09 bastion-01 sshd[39583]: Failed password for invalid user pi from 203.0.113.40 port 41656 ssh2
+Nov 26 15:13:15 bastion-01 sshd[29458]: Invalid user git from 203.0.113.40 port 40628
+Nov 26 15:13:17 bastion-01 sshd[29458]: Failed password for invalid user git from 203.0.113.40 port 40628 ssh2
+Nov 26 15:40:00 bastion-01 sshd[11189]: Accepted publickey for deploy from 198.51.100.12 port 45920 ssh2
+Nov 26 15:46:40 bastion-01 sshd[47178]: Failed password for ci from 198.51.100.20 port 51324 ssh2
+Nov 26 15:47:00 bastion-01 sshd[22850]: Accepted publickey for ci from 198.51.100.20 port 60371 ssh2
+Nov 26 16:40:00 bastion-01 sshd[26073]: Invalid user alicex from 192.0.2.10 port 44254
+Nov 26 16:40:02 bastion-01 sshd[26073]: Failed password for invalid user alicex from 192.0.2.10 port 44254 ssh2
+Nov 26 16:40:07 bastion-01 sshd[13481]: Invalid user bobx from 192.0.2.10 port 56811
+Nov 26 16:40:09 bastion-01 sshd[13481]: Failed password for invalid user bobx from 192.0.2.10 port 56811 ssh2
+Nov 26 16:40:14 bastion-01 sshd[29840]: Invalid user carolx from 192.0.2.10 port 55100
+Nov 26 16:40:16 bastion-01 sshd[29840]: Failed password for invalid user carolx from 192.0.2.10 port 55100 ssh2
+Nov 26 16:40:21 bastion-01 sshd[49740]: Invalid user deployx from 192.0.2.10 port 54880
+Nov 26 16:40:23 bastion-01 sshd[49740]: Failed password for invalid user deployx from 192.0.2.10 port 54880 ssh2
+Nov 26 16:40:28 bastion-01 sshd[47016]: Invalid user cix from 192.0.2.10 port 36432
+Nov 26 16:40:30 bastion-01 sshd[47016]: Failed password for invalid user cix from 192.0.2.10 port 36432 ssh2
+Nov 26 16:40:35 bastion-01 sshd[42284]: Invalid user backupx from 192.0.2.10 port 47812
+Nov 26 16:40:37 bastion-01 sshd[42284]: Failed password for invalid user backupx from 192.0.2.10 port 47812 ssh2
+Nov 26 16:40:42 bastion-01 sshd[21473]: Invalid user wwwx from 192.0.2.10 port 54887
+Nov 26 16:40:44 bastion-01 sshd[21473]: Failed password for invalid user wwwx from 192.0.2.10 port 54887 ssh2
+Nov 26 16:40:49 bastion-01 sshd[5273]: Invalid user mysqlx from 192.0.2.10 port 47159
+Nov 26 16:40:51 bastion-01 sshd[5273]: Failed password for invalid user mysqlx from 192.0.2.10 port 47159 ssh2
+Nov 26 16:40:56 bastion-01 sshd[23268]: Invalid user nagiosx from 192.0.2.10 port 35179
+Nov 26 16:40:58 bastion-01 sshd[23268]: Failed password for invalid user nagiosx from 192.0.2.10 port 35179 ssh2
+Nov 26 16:41:03 bastion-01 sshd[24143]: Invalid user jenkinsx from 192.0.2.10 port 60734
+Nov 26 16:41:05 bastion-01 sshd[24143]: Failed password for invalid user jenkinsx from 192.0.2.10 port 60734 ssh2
+Nov 26 16:41:10 bastion-01 sshd[34502]: Invalid user ansiblex from 192.0.2.10 port 52242
+Nov 26 16:41:12 bastion-01 sshd[34502]: Failed password for invalid user ansiblex from 192.0.2.10 port 52242 ssh2
+Nov 26 16:41:17 bastion-01 sshd[20771]: Invalid user devopsx from 192.0.2.10 port 45319
+Nov 26 16:41:19 bastion-01 sshd[20771]: Failed password for invalid user devopsx from 192.0.2.10 port 45319 ssh2
+Nov 26 16:41:24 bastion-01 sshd[55356]: Invalid user hadoopx from 192.0.2.10 port 54887
+Nov 26 16:41:26 bastion-01 sshd[55356]: Failed password for invalid user hadoopx from 192.0.2.10 port 54887 ssh2
+Nov 26 16:41:31 bastion-01 sshd[14346]: Invalid user elasticx from 192.0.2.10 port 53893
+Nov 26 16:41:33 bastion-01 sshd[14346]: Failed password for invalid user elasticx from 192.0.2.10 port 53893 ssh2
+Nov 26 16:41:38 bastion-01 sshd[30632]: Invalid user kafkax from 192.0.2.10 port 49714
+Nov 26 16:41:40 bastion-01 sshd[30632]: Failed password for invalid user kafkax from 192.0.2.10 port 49714 ssh2
+Nov 26 16:41:45 bastion-01 sshd[33095]: Invalid user redisx from 192.0.2.10 port 45816
+Nov 26 16:41:47 bastion-01 sshd[33095]: Failed password for invalid user redisx from 192.0.2.10 port 45816 ssh2
+Nov 26 16:41:52 bastion-01 sshd[52941]: Invalid user minecraftx from 192.0.2.10 port 53629
+Nov 26 16:41:54 bastion-01 sshd[52941]: Failed password for invalid user minecraftx from 192.0.2.10 port 53629 ssh2
+Nov 26 16:41:59 bastion-01 sshd[21225]: Invalid user steamx from 192.0.2.10 port 49957
+Nov 26 16:42:01 bastion-01 sshd[21225]: Failed password for invalid user steamx from 192.0.2.10 port 49957 ssh2
+Nov 26 16:42:06 bastion-01 sshd[23649]: Invalid user tomcatx from 192.0.2.10 port 44716
+Nov 26 16:42:08 bastion-01 sshd[23649]: Failed password for invalid user tomcatx from 192.0.2.10 port 44716 ssh2
+Nov 26 16:42:13 bastion-01 sshd[12857]: Invalid user zabbixx from 192.0.2.10 port 56605
+Nov 26 16:42:15 bastion-01 sshd[12857]: Failed password for invalid user zabbixx from 192.0.2.10 port 56605 ssh2
+Nov 26 16:42:20 bastion-01 sshd[5424]: Invalid user dockerx from 192.0.2.10 port 51406
+Nov 26 16:42:22 bastion-01 sshd[5424]: Failed password for invalid user dockerx from 192.0.2.10 port 51406 ssh2
+Nov 26 16:42:27 bastion-01 sshd[60599]: Invalid user studentx from 192.0.2.10 port 40426
+Nov 26 16:42:29 bastion-01 sshd[60599]: Failed password for invalid user studentx from 192.0.2.10 port 40426 ssh2
+Nov 26 16:42:34 bastion-01 sshd[60321]: Invalid user teamspeakx from 192.0.2.10 port 57153
+Nov 26 16:42:36 bastion-01 sshd[60321]: Failed password for invalid user teamspeakx from 192.0.2.10 port 57153 ssh2
+Nov 26 16:42:41 bastion-01 sshd[1724]: Invalid user vagrantx from 192.0.2.10 port 49890
+Nov 26 16:42:43 bastion-01 sshd[1724]: Failed password for invalid user vagrantx from 192.0.2.10 port 49890 ssh2
+Nov 26 16:42:48 bastion-01 sshd[22867]: Invalid user alicex from 192.0.2.10 port 46575
+Nov 26 16:42:50 bastion-01 sshd[22867]: Failed password for invalid user alicex from 192.0.2.10 port 46575 ssh2
+Nov 26 16:42:55 bastion-01 sshd[52928]: Invalid user bobx from 192.0.2.10 port 45403
+Nov 26 16:42:57 bastion-01 sshd[52928]: Failed password for invalid user bobx from 192.0.2.10 port 45403 ssh2
+Nov 26 16:43:02 bastion-01 sshd[59680]: Invalid user carolx from 192.0.2.10 port 52793
+Nov 26 16:43:04 bastion-01 sshd[59680]: Failed password for invalid user carolx from 192.0.2.10 port 52793 ssh2
+Nov 26 16:43:09 bastion-01 sshd[24204]: Invalid user deployx from 192.0.2.10 port 43701
+Nov 26 16:43:11 bastion-01 sshd[24204]: Failed password for invalid user deployx from 192.0.2.10 port 43701 ssh2
+Nov 26 16:43:16 bastion-01 sshd[21642]: Invalid user cix from 192.0.2.10 port 51370
+Nov 26 16:43:18 bastion-01 sshd[21642]: Failed password for invalid user cix from 192.0.2.10 port 51370 ssh2
+Nov 26 16:43:23 bastion-01 sshd[17374]: Invalid user backupx from 192.0.2.10 port 38722
+Nov 26 16:43:25 bastion-01 sshd[17374]: Failed password for invalid user backupx from 192.0.2.10 port 38722 ssh2
+Nov 26 16:58:00 bastion-01 sshd[32392]: Invalid user ubuntu from 192.0.2.7 port 43109
+Nov 26 16:58:02 bastion-01 sshd[32392]: Failed password for invalid user ubuntu from 192.0.2.7 port 43109 ssh2
+Nov 26 16:58:07 bastion-01 sshd[25995]: Invalid user ftp from 192.0.2.7 port 41649
+Nov 26 16:58:09 bastion-01 sshd[25995]: Failed password for invalid user ftp from 192.0.2.7 port 41649 ssh2
+Nov 26 16:58:18 bastion-01 sshd[23979]: Invalid user ubuntu from 192.0.2.7 port 40547
+Nov 26 16:58:20 bastion-01 sshd[23979]: Failed password for invalid user ubuntu from 192.0.2.7 port 40547 ssh2
+Nov 26 17:48:00 bastion-01 sshd[50392]: Invalid user ubuntu from 203.0.113.12 port 49446
+Nov 26 17:48:02 bastion-01 sshd[50392]: Failed password for invalid user ubuntu from 203.0.113.12 port 49446 ssh2
+Nov 26 17:48:06 bastion-01 sshd[23217]: Failed password for root from 203.0.113.12 port 57875 ssh2
+Nov 26 17:48:11 bastion-01 sshd[14178]: Invalid user test from 203.0.113.12 port 47310
+Nov 26 17:48:13 bastion-01 sshd[14178]: Failed password for invalid user test from 203.0.113.12 port 47310 ssh2
+Nov 26 17:48:24 bastion-01 sshd[56943]: Invalid user pi from 203.0.113.12 port 36173
+Nov 26 17:48:26 bastion-01 sshd[56943]: Failed password for invalid user pi from 203.0.113.12 port 36173 ssh2
+Nov 26 17:50:00 bastion-01 sshd[9698]: Accepted publickey for deploy from 198.51.100.12 port 43799 ssh2
+Nov 26 21:58:00 bastion-01 sshd[15739]: Invalid user oracle from 192.0.2.36 port 54498
+Nov 26 21:58:02 bastion-01 sshd[15739]: Failed password for invalid user oracle from 192.0.2.36 port 54498 ssh2
+Nov 26 21:58:08 bastion-01 sshd[1070]: Invalid user oracle from 192.0.2.36 port 44304
+Nov 26 21:58:10 bastion-01 sshd[1070]: Failed password for invalid user oracle from 192.0.2.36 port 44304 ssh2
+Nov 26 21:58:12 bastion-01 sshd[21761]: Invalid user user from 192.0.2.36 port 44282
+Nov 26 21:58:14 bastion-01 sshd[21761]: Failed password for invalid user user from 192.0.2.36 port 44282 ssh2
+Nov 26 22:17:00 bastion-01 sshd[51805]: Invalid user git from 203.0.113.87 port 45817
+Nov 26 22:17:02 bastion-01 sshd[51805]: Failed password for invalid user git from 203.0.113.87 port 45817 ssh2
+Nov 26 22:17:04 bastion-01 sshd[51060]: Invalid user pi from 203.0.113.87 port 58594
+Nov 26 22:17:06 bastion-01 sshd[51060]: Failed password for invalid user pi from 203.0.113.87 port 58594 ssh2
+Nov 26 22:17:14 bastion-01 sshd[8150]: Failed password for admin from 203.0.113.87 port 42461 ssh2
+Nov 26 22:23:00 bastion-01 sshd[39174]: Invalid user git from 192.0.2.223 port 51444
+Nov 26 22:23:02 bastion-01 sshd[39174]: Failed password for invalid user git from 192.0.2.223 port 51444 ssh2
+Nov 26 22:23:06 bastion-01 sshd[27739]: Invalid user postgres from 192.0.2.223 port 50218
+Nov 26 22:23:06 bastion-01 sshd[21369]: Invalid user pi from 192.0.2.223 port 32850
+Nov 26 22:23:08 bastion-01 sshd[27739]: Failed password for invalid user postgres from 192.0.2.223 port 50218 ssh2
+Nov 26 22:23:08 bastion-01 sshd[21369]: Failed password for invalid user pi from 192.0.2.223 port 32850 ssh2
+Nov 26 23:21:00 bastion-01 sshd[24812]: Failed password for root from 203.0.113.39 port 38185 ssh2
+Nov 26 23:21:08 bastion-01 sshd[3714]: Invalid user git from 203.0.113.39 port 44121
+Nov 26 23:21:10 bastion-01 sshd[3714]: Failed password for invalid user git from 203.0.113.39 port 44121 ssh2
+Nov 26 23:21:20 bastion-01 sshd[1483]: Invalid user support from 203.0.113.39 port 45957
+Nov 26 23:21:22 bastion-01 sshd[1483]: Failed password for invalid user support from 203.0.113.39 port 45957 ssh2
+Nov 27 00:42:00 bastion-01 sshd[50221]: Failed password for admin from 203.0.113.178 port 48565 ssh2
+Nov 27 00:52:00 bastion-01 sshd[19512]: Invalid user pi from 192.0.2.248 port 51152
+Nov 27 00:52:02 bastion-01 sshd[19512]: Failed password for invalid user pi from 192.0.2.248 port 51152 ssh2
+Nov 27 00:52:08 bastion-01 sshd[51346]: Invalid user pi from 192.0.2.248 port 38972
+Nov 27 00:52:10 bastion-01 sshd[51346]: Failed password for invalid user pi from 192.0.2.248 port 38972 ssh2
+Nov 27 01:26:00 bastion-01 sshd[33776]: Invalid user postgres from 192.0.2.13 port 58665
+Nov 27 01:26:02 bastion-01 sshd[33776]: Failed password for invalid user postgres from 192.0.2.13 port 58665 ssh2
+Nov 27 02:17:00 bastion-01 sshd[51860]: Invalid user test from 203.0.113.171 port 49203
+Nov 27 02:17:02 bastion-01 sshd[51860]: Failed password for invalid user test from 203.0.113.171 port 49203 ssh2
+Nov 27 02:30:00 bastion-01 sshd[12448]: Invalid user guest from 203.0.113.182 port 39305
+Nov 27 02:30:02 bastion-01 sshd[12448]: Failed password for invalid user guest from 203.0.113.182 port 39305 ssh2
+Nov 27 02:30:07 bastion-01 sshd[10422]: Invalid user ubuntu from 203.0.113.182 port 52898
+Nov 27 02:30:09 bastion-01 sshd[10422]: Failed password for invalid user ubuntu from 203.0.113.182 port 52898 ssh2
+Nov 27 04:29:00 bastion-01 sshd[53530]: Failed password for admin from 203.0.113.173 port 47729 ssh2
+Nov 27 05:22:00 bastion-01 sshd[47137]: Invalid user oracle from 203.0.113.93 port 36030
+Nov 27 05:22:02 bastion-01 sshd[47137]: Failed password for invalid user oracle from 203.0.113.93 port 36030 ssh2
+Nov 27 05:22:04 bastion-01 sshd[32550]: Invalid user ftp from 203.0.113.93 port 59145
+Nov 27 05:22:06 bastion-01 sshd[32550]: Failed password for invalid user ftp from 203.0.113.93 port 59145 ssh2
+Nov 27 06:10:00 bastion-01 sshd[46005]: Failed password for admin from 192.0.2.99 port 56877 ssh2
+Nov 27 06:10:11 bastion-01 sshd[56894]: Failed password for root from 192.0.2.99 port 59043 ssh2
+Nov 27 06:10:16 bastion-01 sshd[35175]: Invalid user guest from 192.0.2.99 port 43874
+Nov 27 06:10:18 bastion-01 sshd[35175]: Failed password for invalid user guest from 192.0.2.99 port 43874 ssh2
+Nov 27 06:10:18 bastion-01 sshd[50207]: Invalid user oracle from 192.0.2.99 port 36505
+Nov 27 06:10:20 bastion-01 sshd[50207]: Failed password for invalid user oracle from 192.0.2.99 port 36505 ssh2
+Nov 27 07:04:00 bastion-01 sshd[31066]: Invalid user git from 192.0.2.157 port 43856
+Nov 27 07:04:02 bastion-01 sshd[31066]: Failed password for invalid user git from 192.0.2.157 port 43856 ssh2
+Nov 27 07:04:06 bastion-01 sshd[56319]: Invalid user pi from 192.0.2.157 port 46353
+Nov 27 07:04:08 bastion-01 sshd[56319]: Failed password for invalid user pi from 192.0.2.157 port 46353 ssh2
+Nov 27 07:09:00 bastion-01 sshd[31779]: Failed password for root from 192.0.2.108 port 49033 ssh2
+Nov 27 07:58:00 bastion-01 sshd[37257]: Invalid user guest from 203.0.113.240 port 33307
+Nov 27 07:58:02 bastion-01 sshd[37257]: Failed password for invalid user guest from 203.0.113.240 port 33307 ssh2
+Nov 27 07:58:06 bastion-01 sshd[29427]: Invalid user postgres from 203.0.113.240 port 50728
+Nov 27 07:58:08 bastion-01 sshd[29427]: Failed password for invalid user postgres from 203.0.113.240 port 50728 ssh2
+Nov 27 07:58:22 bastion-01 sshd[54621]: Failed password for admin from 203.0.113.240 port 46188 ssh2
+Nov 27 08:30:00 bastion-01 sshd[39823]: Accepted publickey for ci from 198.51.100.20 port 54608 ssh2
+Nov 27 09:21:00 bastion-01 sshd[18274]: Invalid user ubuntu from 192.0.2.231 port 52958
+Nov 27 09:21:02 bastion-01 sshd[18274]: Failed password for invalid user ubuntu from 192.0.2.231 port 52958 ssh2
+Nov 27 10:16:00 bastion-01 sshd[22496]: Invalid user git from 203.0.113.105 port 34620
+Nov 27 10:16:02 bastion-01 sshd[22496]: Failed password for invalid user git from 203.0.113.105 port 34620 ssh2
+Nov 27 10:16:03 bastion-01 sshd[33454]: Invalid user postgres from 203.0.113.105 port 32799
+Nov 27 10:16:05 bastion-01 sshd[33454]: Failed password for invalid user postgres from 203.0.113.105 port 32799 ssh2
+Nov 27 10:16:06 bastion-01 sshd[46940]: Invalid user support from 203.0.113.105 port 48353
+Nov 27 10:16:08 bastion-01 sshd[46940]: Failed password for invalid user support from 203.0.113.105 port 48353 ssh2
+Nov 27 10:16:15 bastion-01 sshd[45391]: Invalid user test from 203.0.113.105 port 48155
+Nov 27 10:16:17 bastion-01 sshd[45391]: Failed password for invalid user test from 203.0.113.105 port 48155 ssh2
+Nov 27 11:59:00 bastion-01 sshd[49261]: Invalid user guest from 192.0.2.120 port 50528
+Nov 27 11:59:02 bastion-01 sshd[49261]: Failed password for invalid user guest from 192.0.2.120 port 50528 ssh2
+Nov 27 11:59:11 bastion-01 sshd[42560]: Failed password for root from 192.0.2.120 port 40890 ssh2
+Nov 27 11:59:14 bastion-01 sshd[19768]: Failed password for admin from 192.0.2.120 port 40227 ssh2
+Nov 27 11:59:24 bastion-01 sshd[11276]: Failed password for root from 192.0.2.120 port 52025 ssh2
+Nov 27 13:26:00 bastion-01 sshd[22126]: Accepted publickey for ci from 198.51.100.20 port 46949 ssh2
+Nov 27 13:42:00 bastion-01 sshd[5667]: Invalid user oracle from 203.0.113.141 port 42912
+Nov 27 13:42:02 bastion-01 sshd[5667]: Failed password for invalid user oracle from 203.0.113.141 port 42912 ssh2
+Nov 27 13:42:10 bastion-01 sshd[12074]: Invalid user git from 203.0.113.141 port 46408
+Nov 27 13:42:11 bastion-01 sshd[56524]: Invalid user pi from 203.0.113.141 port 54262
+Nov 27 13:42:12 bastion-01 sshd[12074]: Failed password for invalid user git from 203.0.113.141 port 46408 ssh2
+Nov 27 13:42:13 bastion-01 sshd[56524]: Failed password for invalid user pi from 203.0.113.141 port 54262 ssh2
+Nov 27 14:00:00 bastion-01 sshd[54125]: Failed password for alice from 203.0.113.77 port 44571 ssh2
+Nov 27 14:00:17 bastion-01 sshd[60652]: Failed password for bob from 203.0.113.77 port 56045 ssh2
+Nov 27 14:00:34 bastion-01 sshd[31508]: Failed password for carol from 203.0.113.77 port 40765 ssh2
+Nov 27 14:00:51 bastion-01 sshd[8929]: Failed password for deploy from 203.0.113.77 port 52459 ssh2
+Nov 27 14:01:08 bastion-01 sshd[53978]: Failed password for ci from 203.0.113.77 port 53874 ssh2
+Nov 27 14:01:25 bastion-01 sshd[38469]: Failed password for backup from 203.0.113.77 port 55083 ssh2
+Nov 27 14:01:42 bastion-01 sshd[56401]: Failed password for www from 203.0.113.77 port 58840 ssh2
+Nov 27 14:01:59 bastion-01 sshd[16576]: Failed password for mysql from 203.0.113.77 port 52151 ssh2
+Nov 27 14:02:16 bastion-01 sshd[4430]: Failed password for nagios from 203.0.113.77 port 44244 ssh2
+Nov 27 14:02:33 bastion-01 sshd[18805]: Failed password for jenkins from 203.0.113.77 port 47183 ssh2
+Nov 27 14:02:50 bastion-01 sshd[39279]: Failed password for ansible from 203.0.113.77 port 34433 ssh2
+Nov 27 14:03:07 bastion-01 sshd[32832]: Failed password for devops from 203.0.113.77 port 43352 ssh2
+Nov 27 14:03:24 bastion-01 sshd[17081]: Failed password for hadoop from 203.0.113.77 port 38610 ssh2
+Nov 27 14:03:41 bastion-01 sshd[36197]: Failed password for elastic from 203.0.113.77 port 46000 ssh2
+Nov 27 14:03:58 bastion-01 sshd[49173]: Failed password for kafka from 203.0.113.77 port 60250 ssh2
+Nov 27 14:04:15 bastion-01 sshd[44870]: Failed password for redis from 203.0.113.77 port 33459 ssh2
+Nov 27 14:04:32 bastion-01 sshd[47733]: Failed password for minecraft from 203.0.113.77 port 55325 ssh2
+Nov 27 14:04:49 bastion-01 sshd[53448]: Failed password for steam from 203.0.113.77 port 51229 ssh2
+Nov 27 14:05:06 bastion-01 sshd[5466]: Failed password for tomcat from 203.0.113.77 port 48369 ssh2
+Nov 27 14:05:23 bastion-01 sshd[42437]: Failed password for zabbix from 203.0.113.77 port 41278 ssh2
+Nov 27 14:05:40 bastion-01 sshd[41563]: Failed password for docker from 203.0.113.77 port 55473 ssh2
+Nov 27 14:05:57 bastion-01 sshd[17377]: Failed password for student from 203.0.113.77 port 49724 ssh2
+Nov 27 14:06:14 bastion-01 sshd[60442]: Failed password for teamspeak from 203.0.113.77 port 40767 ssh2
+Nov 27 14:06:31 bastion-01 sshd[33448]: Failed password for vagrant from 203.0.113.77 port 44446 ssh2
+Nov 27 14:34:00 bastion-01 sshd[28088]: Accepted publickey for ci from 198.51.100.20 port 59120 ssh2
+Nov 27 15:39:40 bastion-01 sshd[14279]: Failed password for ci from 198.51.100.20 port 42025 ssh2
+Nov 27 15:40:00 bastion-01 sshd[30133]: Accepted publickey for ci from 198.51.100.20 port 52348 ssh2
+Nov 27 15:46:00 bastion-01 sshd[8251]: Accepted publickey for backup from 198.51.100.31 port 57746 ssh2
+Nov 27 15:56:00 bastion-01 sshd[15938]: Failed password for admin from 203.0.113.241 port 36007 ssh2
+Nov 27 15:56:09 bastion-01 sshd[42033]: Failed password for admin from 203.0.113.241 port 38463 ssh2
+Nov 27 15:56:12 bastion-01 sshd[46837]: Invalid user oracle from 203.0.113.241 port 53206
+Nov 27 15:56:14 bastion-01 sshd[46837]: Failed password for invalid user oracle from 203.0.113.241 port 53206 ssh2
+Nov 27 15:58:00 bastion-01 sshd[56380]: Accepted publickey for deploy from 198.51.100.12 port 41467 ssh2
+Nov 27 16:18:40 bastion-01 sshd[49626]: Failed password for alice from 198.51.100.7 port 41731 ssh2
+Nov 27 16:19:00 bastion-01 sshd[23645]: Accepted publickey for alice from 198.51.100.7 port 32834 ssh2
+Nov 27 16:19:00 bastion-01 sshd[42872]: Invalid user ftp from 192.0.2.102 port 41062
+Nov 27 16:19:02 bastion-01 sshd[42872]: Failed password for invalid user ftp from 192.0.2.102 port 41062 ssh2
+Nov 27 16:19:06 bastion-01 sshd[40327]: Invalid user ftp from 192.0.2.102 port 37760
+Nov 27 16:19:08 bastion-01 sshd[40327]: Failed password for invalid user ftp from 192.0.2.102 port 37760 ssh2
+Nov 27 16:31:00 bastion-01 sshd[40196]: Accepted publickey for ci from 198.51.100.20 port 36079 ssh2
+Nov 27 16:55:00 bastion-01 sshd[9748]: Invalid user ubuntu from 203.0.113.146 port 51312
+Nov 27 16:55:02 bastion-01 sshd[9748]: Failed password for invalid user ubuntu from 203.0.113.146 port 51312 ssh2
+Nov 27 16:55:08 bastion-01 sshd[48144]: Invalid user test from 203.0.113.146 port 35093
+Nov 27 16:55:10 bastion-01 sshd[48144]: Failed password for invalid user test from 203.0.113.146 port 35093 ssh2
+Nov 27 16:55:12 bastion-01 sshd[43176]: Failed password for admin from 203.0.113.146 port 51483 ssh2
+Nov 27 17:14:00 bastion-01 sshd[20479]: Accepted publickey for backup from 198.51.100.31 port 45350 ssh2
+Nov 27 17:29:00 bastion-01 sshd[26813]: Accepted publickey for backup from 198.51.100.31 port 41147 ssh2
+Nov 27 17:39:00 bastion-01 sshd[15465]: Invalid user support from 203.0.113.89 port 38977
+Nov 27 17:39:02 bastion-01 sshd[15465]: Failed password for invalid user support from 203.0.113.89 port 38977 ssh2
+Nov 27 17:39:10 bastion-01 sshd[42804]: Failed password for admin from 203.0.113.89 port 57664 ssh2
+Nov 27 17:39:10 bastion-01 sshd[13859]: Invalid user ubuntu from 203.0.113.89 port 33914
+Nov 27 17:39:12 bastion-01 sshd[13859]: Failed password for invalid user ubuntu from 203.0.113.89 port 33914 ssh2
+Nov 27 18:55:00 bastion-01 sshd[41245]: Invalid user user from 203.0.113.76 port 59337
+Nov 27 18:55:02 bastion-01 sshd[41245]: Failed password for invalid user user from 203.0.113.76 port 59337 ssh2
+Nov 27 18:55:07 bastion-01 sshd[23874]: Invalid user support from 203.0.113.76 port 46421
+Nov 27 18:55:09 bastion-01 sshd[23874]: Failed password for invalid user support from 203.0.113.76 port 46421 ssh2
+Nov 27 18:55:22 bastion-01 sshd[26813]: Invalid user ftp from 203.0.113.76 port 43647
+Nov 27 18:55:24 bastion-01 sshd[26813]: Failed password for invalid user ftp from 203.0.113.76 port 43647 ssh2
+Nov 27 21:47:00 bastion-01 sshd[55866]: Invalid user ftp from 203.0.113.235 port 59866
+Nov 27 21:47:02 bastion-01 sshd[55866]: Failed password for invalid user ftp from 203.0.113.235 port 59866 ssh2
+Nov 27 21:47:04 bastion-01 sshd[59345]: Invalid user postgres from 203.0.113.235 port 36977
+Nov 27 21:47:06 bastion-01 sshd[59345]: Failed password for invalid user postgres from 203.0.113.235 port 36977 ssh2
+Nov 27 21:47:08 bastion-01 sshd[60275]: Invalid user ftp from 203.0.113.235 port 60278
+Nov 27 21:47:10 bastion-01 sshd[60275]: Failed password for invalid user ftp from 203.0.113.235 port 60278 ssh2
+Nov 27 21:47:33 bastion-01 sshd[32969]: Invalid user guest from 203.0.113.235 port 38354
+Nov 27 21:47:35 bastion-01 sshd[32969]: Failed password for invalid user guest from 203.0.113.235 port 38354 ssh2
+Nov 27 22:33:00 bastion-01 sshd[34127]: Invalid user pi from 203.0.113.148 port 54022
+Nov 27 22:33:02 bastion-01 sshd[34127]: Failed password for invalid user pi from 203.0.113.148 port 54022 ssh2
+Nov 27 22:33:09 bastion-01 sshd[13769]: Invalid user oracle from 203.0.113.148 port 42688
+Nov 27 22:33:11 bastion-01 sshd[13769]: Failed password for invalid user oracle from 203.0.113.148 port 42688 ssh2
+Nov 27 22:33:16 bastion-01 sshd[55368]: Invalid user pi from 203.0.113.148 port 39651
+Nov 27 22:33:18 bastion-01 sshd[55368]: Failed password for invalid user pi from 203.0.113.148 port 39651 ssh2
+Nov 27 22:33:21 bastion-01 sshd[33092]: Invalid user postgres from 203.0.113.148 port 36571
+Nov 27 22:33:23 bastion-01 sshd[33092]: Failed password for invalid user postgres from 203.0.113.148 port 36571 ssh2
+Nov 27 22:57:00 bastion-01 sshd[37774]: Invalid user ftp from 192.0.2.90 port 49094
+Nov 27 22:57:02 bastion-01 sshd[37774]: Failed password for invalid user ftp from 192.0.2.90 port 49094 ssh2
+Nov 27 22:57:06 bastion-01 sshd[11450]: Invalid user user from 192.0.2.90 port 60308
+Nov 27 22:57:08 bastion-01 sshd[11450]: Failed password for invalid user user from 192.0.2.90 port 60308 ssh2
+Nov 27 22:57:16 bastion-01 sshd[38400]: Failed password for root from 192.0.2.90 port 33050 ssh2
+Nov 27 22:57:18 bastion-01 sshd[36907]: Invalid user oracle from 192.0.2.90 port 50610
+Nov 27 22:57:20 bastion-01 sshd[36907]: Failed password for invalid user oracle from 192.0.2.90 port 50610 ssh2
+Nov 27 23:04:00 bastion-01 sshd[38003]: Invalid user support from 203.0.113.191 port 47604
+Nov 27 23:04:02 bastion-01 sshd[38003]: Failed password for invalid user support from 203.0.113.191 port 47604 ssh2
+Nov 27 23:50:00 bastion-01 sshd[1790]: Invalid user pi from 192.0.2.101 port 52598
+Nov 27 23:50:02 bastion-01 sshd[1790]: Failed password for invalid user pi from 192.0.2.101 port 52598 ssh2
+Nov 27 23:50:08 bastion-01 sshd[1869]: Invalid user pi from 192.0.2.101 port 36794
+Nov 27 23:50:10 bastion-01 sshd[1869]: Failed password for invalid user pi from 192.0.2.101 port 36794 ssh2
+Nov 27 23:50:20 bastion-01 sshd[59551]: Invalid user ftp from 192.0.2.101 port 39826
+Nov 27 23:50:22 bastion-01 sshd[59551]: Failed password for invalid user ftp from 192.0.2.101 port 39826 ssh2
+Nov 28 01:00:00 bastion-01 sshd[16493]: Invalid user user from 192.0.2.189 port 48435
+Nov 28 01:00:02 bastion-01 sshd[16493]: Failed password for invalid user user from 192.0.2.189 port 48435 ssh2
+Nov 28 01:00:10 bastion-01 sshd[14203]: Invalid user user from 192.0.2.189 port 55606
+Nov 28 01:00:12 bastion-01 sshd[14203]: Failed password for invalid user user from 192.0.2.189 port 55606 ssh2
+Nov 28 01:36:00 bastion-01 sshd[34282]: Invalid user git from 192.0.2.55 port 58669
+Nov 28 01:36:02 bastion-01 sshd[34282]: Failed password for invalid user git from 192.0.2.55 port 58669 ssh2
+Nov 28 01:36:05 bastion-01 sshd[10786]: Invalid user test from 192.0.2.55 port 45704
+Nov 28 01:36:07 bastion-01 sshd[10786]: Failed password for invalid user test from 192.0.2.55 port 45704 ssh2
+Nov 28 01:36:12 bastion-01 sshd[16253]: Invalid user ftp from 192.0.2.55 port 42443
+Nov 28 01:36:14 bastion-01 sshd[16253]: Failed password for invalid user ftp from 192.0.2.55 port 42443 ssh2
+Nov 28 02:32:00 bastion-01 sshd[6961]: Failed password for root from 203.0.113.222 port 46645 ssh2
+Nov 28 02:32:06 bastion-01 sshd[16422]: Failed password for root from 203.0.113.222 port 37400 ssh2
+Nov 28 02:32:22 bastion-01 sshd[24681]: Invalid user git from 203.0.113.222 port 52978
+Nov 28 02:32:24 bastion-01 sshd[24681]: Failed password for invalid user git from 203.0.113.222 port 52978 ssh2
+Nov 28 03:07:00 bastion-01 sshd[56059]: Invalid user ftp from 203.0.113.104 port 56322
+Nov 28 03:07:02 bastion-01 sshd[56059]: Failed password for invalid user ftp from 203.0.113.104 port 56322 ssh2
+Nov 28 03:07:04 bastion-01 sshd[46215]: Invalid user git from 203.0.113.104 port 56118
+Nov 28 03:07:06 bastion-01 sshd[46215]: Failed password for invalid user git from 203.0.113.104 port 56118 ssh2
+Nov 28 05:50:00 bastion-01 sshd[53651]: Invalid user pi from 203.0.113.49 port 39904
+Nov 28 05:50:02 bastion-01 sshd[53651]: Failed password for invalid user pi from 203.0.113.49 port 39904 ssh2
+Nov 28 05:50:08 bastion-01 sshd[60126]: Invalid user pi from 203.0.113.49 port 53549
+Nov 28 05:50:10 bastion-01 sshd[60126]: Failed password for invalid user pi from 203.0.113.49 port 53549 ssh2
+Nov 28 05:50:14 bastion-01 sshd[23248]: Invalid user ubuntu from 203.0.113.49 port 45252
+Nov 28 05:50:16 bastion-01 sshd[23248]: Failed password for invalid user ubuntu from 203.0.113.49 port 45252 ssh2
+Nov 28 05:50:21 bastion-01 sshd[44833]: Invalid user git from 203.0.113.49 port 49931
+Nov 28 05:50:23 bastion-01 sshd[44833]: Failed password for invalid user git from 203.0.113.49 port 49931 ssh2
+Nov 28 06:19:00 bastion-01 sshd[51030]: Invalid user pi from 192.0.2.17 port 38276
+Nov 28 06:19:02 bastion-01 sshd[51030]: Failed password for invalid user pi from 192.0.2.17 port 38276 ssh2
+Nov 28 06:19:09 bastion-01 sshd[54638]: Invalid user git from 192.0.2.17 port 53267
+Nov 28 06:19:11 bastion-01 sshd[54638]: Failed password for invalid user git from 192.0.2.17 port 53267 ssh2
+Nov 28 07:26:00 bastion-01 sshd[35008]: Invalid user oracle from 203.0.113.87 port 38098
+Nov 28 07:26:02 bastion-01 sshd[35008]: Failed password for invalid user oracle from 203.0.113.87 port 38098 ssh2
+Nov 28 08:13:00 bastion-01 sshd[31560]: Accepted publickey for deploy from 198.51.100.12 port 46606 ssh2
+Nov 28 08:20:00 bastion-01 sshd[45237]: Failed password for admin from 192.0.2.34 port 52064 ssh2
+Nov 28 08:27:40 bastion-01 sshd[35668]: Failed password for deploy from 198.51.100.12 port 47213 ssh2
+Nov 28 08:28:00 bastion-01 sshd[14932]: Accepted publickey for deploy from 198.51.100.12 port 56992 ssh2
+Nov 28 09:41:00 bastion-01 sshd[43699]: Invalid user postgres from 192.0.2.249 port 45959
+Nov 28 09:41:02 bastion-01 sshd[43699]: Failed password for invalid user postgres from 192.0.2.249 port 45959 ssh2
+Nov 28 09:41:09 bastion-01 sshd[45794]: Invalid user pi from 192.0.2.249 port 43008
+Nov 28 09:41:11 bastion-01 sshd[45794]: Failed password for invalid user pi from 192.0.2.249 port 43008 ssh2
+Nov 28 09:41:20 bastion-01 sshd[33656]: Invalid user ubuntu from 192.0.2.249 port 49316
+Nov 28 09:41:22 bastion-01 sshd[33656]: Failed password for invalid user ubuntu from 192.0.2.249 port 49316 ssh2
+Nov 28 10:22:00 bastion-01 sshd[34136]: Invalid user oracle from 192.0.2.76 port 49881
+Nov 28 10:22:02 bastion-01 sshd[34136]: Failed password for invalid user oracle from 192.0.2.76 port 49881 ssh2
+Nov 28 10:46:40 bastion-01 sshd[41181]: Failed password for backup from 198.51.100.31 port 37588 ssh2
+Nov 28 10:47:00 bastion-01 sshd[46462]: Accepted publickey for backup from 198.51.100.31 port 45280 ssh2
+Nov 28 11:02:00 bastion-01 sshd[37407]: Invalid user test from 203.0.113.24 port 40343
+Nov 28 11:02:02 bastion-01 sshd[37407]: Failed password for invalid user test from 203.0.113.24 port 40343 ssh2
+Nov 28 11:02:04 bastion-01 sshd[53230]: Failed password for root from 203.0.113.24 port 53516 ssh2
+Nov 28 11:03:00 bastion-01 sudo[11212]:      bob : 3 incorrect password attempts ; TTY=pts/1 ; PWD=/home/bob ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Nov 28 12:02:00 bastion-01 sshd[8811]: Invalid user git from 203.0.113.111 port 37761
+Nov 28 12:02:02 bastion-01 sshd[8811]: Failed password for invalid user git from 203.0.113.111 port 37761 ssh2
+Nov 28 12:02:06 bastion-01 sshd[50368]: Invalid user test from 203.0.113.111 port 54107
+Nov 28 12:02:08 bastion-01 sshd[50368]: Failed password for invalid user test from 203.0.113.111 port 54107 ssh2
+Nov 28 12:02:09 bastion-01 sshd[47897]: Invalid user pi from 203.0.113.111 port 41289
+Nov 28 12:02:11 bastion-01 sshd[47897]: Failed password for invalid user pi from 203.0.113.111 port 41289 ssh2
+Nov 28 12:02:12 bastion-01 sshd[9515]: Invalid user ftp from 203.0.113.111 port 44072
+Nov 28 12:02:14 bastion-01 sshd[9515]: Failed password for invalid user ftp from 203.0.113.111 port 44072 ssh2
+Nov 28 12:25:00 bastion-01 sshd[19691]: Invalid user ubuntu from 203.0.113.83 port 56808
+Nov 28 12:25:02 bastion-01 sshd[19691]: Failed password for invalid user ubuntu from 203.0.113.83 port 56808 ssh2
+Nov 28 12:34:00 bastion-01 sshd[42461]: Invalid user ubuntu from 192.0.2.123 port 49253
+Nov 28 12:34:02 bastion-01 sshd[42461]: Failed password for invalid user ubuntu from 192.0.2.123 port 49253 ssh2
+Nov 28 12:34:11 bastion-01 sshd[42756]: Failed password for admin from 192.0.2.123 port 35219 ssh2
+Nov 28 12:41:00 bastion-01 sshd[34238]: Invalid user git from 192.0.2.13 port 37015
+Nov 28 12:41:02 bastion-01 sshd[34238]: Failed password for invalid user git from 192.0.2.13 port 37015 ssh2
+Nov 28 12:41:03 bastion-01 sshd[7348]: Invalid user git from 192.0.2.13 port 47352
+Nov 28 12:41:05 bastion-01 sshd[7348]: Failed password for invalid user git from 192.0.2.13 port 47352 ssh2
+Nov 28 12:42:00 bastion-01 sshd[14495]: Accepted publickey for backup from 198.51.100.31 port 55944 ssh2
+Nov 28 13:04:00 bastion-01 sshd[10078]: Invalid user test from 192.0.2.108 port 39013
+Nov 28 13:04:02 bastion-01 sshd[10078]: Failed password for invalid user test from 192.0.2.108 port 39013 ssh2
+Nov 28 13:04:04 bastion-01 sshd[16561]: Invalid user user from 192.0.2.108 port 56181
+Nov 28 13:04:06 bastion-01 sshd[16561]: Failed password for invalid user user from 192.0.2.108 port 56181 ssh2
+Nov 28 13:04:22 bastion-01 sshd[32867]: Invalid user user from 192.0.2.108 port 38642
+Nov 28 13:04:24 bastion-01 sshd[32867]: Failed password for invalid user user from 192.0.2.108 port 38642 ssh2
+Nov 28 13:28:00 bastion-01 sshd[15634]: Accepted publickey for backup from 198.51.100.31 port 36186 ssh2
+Nov 28 14:33:00 bastion-01 sshd[48652]: Invalid user pi from 192.0.2.129 port 56041
+Nov 28 14:33:02 bastion-01 sshd[48652]: Failed password for invalid user pi from 192.0.2.129 port 56041 ssh2
+Nov 28 14:33:03 bastion-01 sshd[29610]: Invalid user pi from 192.0.2.129 port 47499
+Nov 28 14:33:05 bastion-01 sshd[29610]: Failed password for invalid user pi from 192.0.2.129 port 47499 ssh2
+Nov 28 14:33:15 bastion-01 sshd[4543]: Failed password for admin from 192.0.2.129 port 52870 ssh2
+Nov 28 14:33:18 bastion-01 sshd[43188]: Failed password for root from 192.0.2.129 port 42724 ssh2
+Nov 28 14:34:00 bastion-01 sshd[2277]: Accepted publickey for ci from 198.51.100.20 port 36715 ssh2
+Nov 28 14:45:00 bastion-01 sshd[35906]: Accepted publickey for ci from 198.51.100.20 port 60755 ssh2
+Nov 28 14:47:00 bastion-01 sshd[29494]: Failed password for root from 203.0.113.219 port 37395 ssh2
+Nov 28 14:47:07 bastion-01 sshd[5705]: Failed password for admin from 203.0.113.219 port 42576 ssh2
+Nov 28 16:43:00 bastion-01 sshd[13747]: Invalid user test from 203.0.113.79 port 36903
+Nov 28 16:43:02 bastion-01 sshd[13747]: Failed password for invalid user test from 203.0.113.79 port 36903 ssh2
+Nov 28 16:45:00 bastion-01 sshd[46938]: Accepted publickey for deploy from 198.51.100.12 port 50481 ssh2
+Nov 28 17:35:00 bastion-01 sshd[55731]: Accepted publickey for backup from 198.51.100.31 port 59177 ssh2
+Nov 28 18:10:00 bastion-01 sshd[59243]: Failed password for admin from 203.0.113.100 port 48352 ssh2
+Nov 28 18:10:13 bastion-01 sshd[30940]: Failed password for admin from 203.0.113.101 port 42763 ssh2
+Nov 28 18:10:26 bastion-01 sshd[8121]: Failed password for admin from 203.0.113.102 port 36988 ssh2
+Nov 28 18:10:39 bastion-01 sshd[34998]: Failed password for admin from 203.0.113.103 port 41299 ssh2
+Nov 28 18:10:52 bastion-01 sshd[51773]: Failed password for admin from 203.0.113.104 port 46050 ssh2
+Nov 28 18:11:05 bastion-01 sshd[21403]: Failed password for admin from 203.0.113.105 port 49546 ssh2
+Nov 28 18:11:18 bastion-01 sshd[16100]: Failed password for admin from 203.0.113.106 port 54597 ssh2
+Nov 28 18:11:31 bastion-01 sshd[17806]: Failed password for admin from 203.0.113.107 port 36416 ssh2
+Nov 28 18:11:44 bastion-01 sshd[31048]: Failed password for admin from 203.0.113.108 port 33019 ssh2
+Nov 28 18:11:57 bastion-01 sshd[48929]: Failed password for admin from 203.0.113.109 port 33581 ssh2
+Nov 28 18:12:10 bastion-01 sshd[31553]: Failed password for admin from 203.0.113.110 port 60058 ssh2
+Nov 28 18:12:23 bastion-01 sshd[36134]: Failed password for admin from 203.0.113.111 port 39520 ssh2
+Nov 28 18:12:36 bastion-01 sshd[53146]: Failed password for admin from 203.0.113.112 port 37447 ssh2
+Nov 28 18:12:49 bastion-01 sshd[43945]: Failed password for admin from 203.0.113.113 port 36172 ssh2
+Nov 28 18:13:02 bastion-01 sshd[20739]: Failed password for admin from 203.0.113.114 port 50745 ssh2
+Nov 28 18:13:15 bastion-01 sshd[45704]: Failed password for admin from 203.0.113.115 port 46486 ssh2
+Nov 28 18:13:28 bastion-01 sshd[17150]: Failed password for admin from 203.0.113.100 port 47413 ssh2
+Nov 28 18:13:41 bastion-01 sshd[39251]: Failed password for admin from 203.0.113.101 port 42188 ssh2
+Nov 28 18:13:54 bastion-01 sshd[10818]: Failed password for admin from 203.0.113.102 port 47034 ssh2
+Nov 28 18:14:07 bastion-01 sshd[57497]: Failed password for admin from 203.0.113.103 port 59009 ssh2
+Nov 28 18:14:20 bastion-01 sshd[46206]: Failed password for admin from 203.0.113.104 port 43797 ssh2
+Nov 28 18:14:33 bastion-01 sshd[35726]: Failed password for admin from 203.0.113.105 port 53099 ssh2
+Nov 28 18:14:46 bastion-01 sshd[2092]: Failed password for admin from 203.0.113.106 port 44224 ssh2
+Nov 28 18:14:59 bastion-01 sshd[58296]: Failed password for admin from 203.0.113.107 port 58154 ssh2
+Nov 28 18:15:12 bastion-01 sshd[54511]: Failed password for admin from 203.0.113.108 port 51881 ssh2
+Nov 28 18:15:25 bastion-01 sshd[15043]: Failed password for admin from 203.0.113.109 port 38342 ssh2
+Nov 28 18:15:38 bastion-01 sshd[47471]: Failed password for admin from 203.0.113.110 port 60763 ssh2
+Nov 28 18:15:51 bastion-01 sshd[6626]: Failed password for admin from 203.0.113.111 port 47099 ssh2
+Nov 28 18:16:04 bastion-01 sshd[12091]: Failed password for admin from 203.0.113.112 port 57145 ssh2
+Nov 28 18:16:17 bastion-01 sshd[26914]: Failed password for admin from 203.0.113.113 port 52027 ssh2
+Nov 28 18:16:30 bastion-01 sshd[28159]: Failed password for admin from 203.0.113.114 port 60714 ssh2
+Nov 28 18:16:43 bastion-01 sshd[26407]: Failed password for admin from 203.0.113.115 port 45513 ssh2
+Nov 28 18:16:56 bastion-01 sshd[24458]: Failed password for admin from 203.0.113.100 port 56920 ssh2
+Nov 28 18:17:09 bastion-01 sshd[40888]: Failed password for admin from 203.0.113.101 port 44483 ssh2
+Nov 28 18:17:22 bastion-01 sshd[33214]: Failed password for admin from 203.0.113.102 port 51132 ssh2
+Nov 28 18:17:35 bastion-01 sshd[25473]: Failed password for admin from 203.0.113.103 port 39408 ssh2
+Nov 28 18:17:48 bastion-01 sshd[12844]: Failed password for admin from 203.0.113.104 port 41783 ssh2
+Nov 28 18:18:01 bastion-01 sshd[54583]: Failed password for admin from 203.0.113.105 port 51218 ssh2
+Nov 28 18:18:14 bastion-01 sshd[25091]: Failed password for admin from 203.0.113.106 port 51899 ssh2
+Nov 28 18:18:27 bastion-01 sshd[54663]: Failed password for admin from 203.0.113.107 port 34513 ssh2
+Nov 28 18:18:40 bastion-01 sshd[10009]: Failed password for admin from 203.0.113.108 port 45618 ssh2
+Nov 28 18:18:53 bastion-01 sshd[20631]: Failed password for admin from 203.0.113.109 port 45939 ssh2
+Nov 28 18:19:06 bastion-01 sshd[47841]: Failed password for admin from 203.0.113.110 port 43809 ssh2
+Nov 28 18:19:19 bastion-01 sshd[54331]: Failed password for admin from 203.0.113.111 port 34685 ssh2
+Nov 28 18:19:32 bastion-01 sshd[32985]: Failed password for admin from 203.0.113.112 port 34462 ssh2
+Nov 28 18:19:45 bastion-01 sshd[57200]: Failed password for admin from 203.0.113.113 port 45035 ssh2
+Nov 28 18:19:58 bastion-01 sshd[29238]: Failed password for admin from 203.0.113.114 port 33220 ssh2
+Nov 28 18:20:11 bastion-01 sshd[45819]: Failed password for admin from 203.0.113.115 port 53975 ssh2
+Nov 28 20:48:00 bastion-01 sshd[40086]: Invalid user ubuntu from 192.0.2.93 port 36093
+Nov 28 20:48:02 bastion-01 sshd[40086]: Failed password for invalid user ubuntu from 192.0.2.93 port 36093 ssh2
+Nov 28 21:38:00 bastion-01 sshd[3662]: Invalid user pi from 203.0.113.2 port 35079
+Nov 28 21:38:02 bastion-01 sshd[3662]: Failed password for invalid user pi from 203.0.113.2 port 35079 ssh2
+Nov 28 21:38:08 bastion-01 sshd[41718]: Failed password for admin from 203.0.113.2 port 38643 ssh2
+Nov 28 21:38:16 bastion-01 sshd[29544]: Invalid user ubuntu from 203.0.113.2 port 42012
+Nov 28 21:38:18 bastion-01 sshd[29544]: Failed password for invalid user ubuntu from 203.0.113.2 port 42012 ssh2
+Nov 28 21:38:24 bastion-01 sshd[10790]: Invalid user ubuntu from 203.0.113.2 port 59586
+Nov 28 21:38:26 bastion-01 sshd[10790]: Failed password for invalid user ubuntu from 203.0.113.2 port 59586 ssh2
+Nov 28 21:55:00 bastion-01 sshd[38885]: Invalid user test from 192.0.2.186 port 44560
+Nov 28 21:55:02 bastion-01 sshd[38885]: Failed password for invalid user test from 192.0.2.186 port 44560 ssh2
+Nov 28 21:55:07 bastion-01 sshd[43096]: Invalid user git from 192.0.2.186 port 38528
+Nov 28 21:55:09 bastion-01 sshd[43096]: Failed password for invalid user git from 192.0.2.186 port 38528 ssh2
+Nov 28 21:55:21 bastion-01 sshd[24736]: Invalid user pi from 192.0.2.186 port 38542
+Nov 28 21:55:22 bastion-01 sshd[60289]: Invalid user pi from 192.0.2.186 port 60677
+Nov 28 21:55:23 bastion-01 sshd[24736]: Failed password for invalid user pi from 192.0.2.186 port 38542 ssh2
+Nov 28 21:55:24 bastion-01 sshd[60289]: Failed password for invalid user pi from 192.0.2.186 port 60677 ssh2
+Nov 29 01:12:00 bastion-01 sshd[44974]: Invalid user test from 192.0.2.105 port 59556
+Nov 29 01:12:02 bastion-01 sshd[44974]: Failed password for invalid user test from 192.0.2.105 port 59556 ssh2
+Nov 29 01:12:09 bastion-01 sshd[36384]: Invalid user pi from 192.0.2.105 port 59281
+Nov 29 01:12:11 bastion-01 sshd[36384]: Failed password for invalid user pi from 192.0.2.105 port 59281 ssh2
+Nov 29 01:50:00 bastion-01 sshd[12201]: Invalid user git from 192.0.2.123 port 33013
+Nov 29 01:50:02 bastion-01 sshd[12201]: Failed password for invalid user git from 192.0.2.123 port 33013 ssh2
+Nov 29 01:50:07 bastion-01 sshd[26874]: Invalid user git from 192.0.2.123 port 48272
+Nov 29 01:50:09 bastion-01 sshd[26874]: Failed password for invalid user git from 192.0.2.123 port 48272 ssh2
+Nov 29 01:51:00 bastion-01 sshd[52123]: Invalid user ftp from 203.0.113.79 port 35937
+Nov 29 01:51:02 bastion-01 sshd[52123]: Failed password for invalid user ftp from 203.0.113.79 port 35937 ssh2
+Nov 29 01:51:08 bastion-01 sshd[28066]: Invalid user guest from 203.0.113.79 port 58839
+Nov 29 01:51:09 bastion-01 sshd[40841]: Invalid user guest from 203.0.113.79 port 43389
+Nov 29 01:51:10 bastion-01 sshd[28066]: Failed password for invalid user guest from 203.0.113.79 port 58839 ssh2
+Nov 29 01:51:11 bastion-01 sshd[40841]: Failed password for invalid user guest from 203.0.113.79 port 43389 ssh2
+Nov 29 01:51:18 bastion-01 sshd[23732]: Invalid user ftp from 203.0.113.79 port 40182
+Nov 29 01:51:20 bastion-01 sshd[23732]: Failed password for invalid user ftp from 203.0.113.79 port 40182 ssh2
+Nov 29 02:20:00 bastion-01 sshd[17312]: Invalid user ftp from 192.0.2.65 port 52181
+Nov 29 02:20:02 bastion-01 sshd[17312]: Failed password for invalid user ftp from 192.0.2.65 port 52181 ssh2
+Nov 29 06:01:00 bastion-01 sshd[27774]: Invalid user guest from 192.0.2.198 port 45193
+Nov 29 06:01:02 bastion-01 sshd[27774]: Failed password for invalid user guest from 192.0.2.198 port 45193 ssh2
+Nov 29 07:06:00 bastion-01 sshd[29909]: Invalid user test from 192.0.2.91 port 48432
+Nov 29 07:06:02 bastion-01 sshd[29909]: Failed password for invalid user test from 192.0.2.91 port 48432 ssh2
+Nov 29 07:06:10 bastion-01 sshd[51245]: Invalid user test from 192.0.2.91 port 37267
+Nov 29 07:06:12 bastion-01 sshd[51245]: Failed password for invalid user test from 192.0.2.91 port 37267 ssh2
+Nov 29 07:06:14 bastion-01 sshd[21438]: Invalid user oracle from 192.0.2.91 port 53348
+Nov 29 07:06:16 bastion-01 sshd[21438]: Failed password for invalid user oracle from 192.0.2.91 port 53348 ssh2
+Nov 29 07:12:00 bastion-01 sshd[24641]: Invalid user support from 203.0.113.213 port 36813
+Nov 29 07:12:02 bastion-01 sshd[24641]: Failed password for invalid user support from 203.0.113.213 port 36813 ssh2
+Nov 29 07:12:05 bastion-01 sshd[5239]: Invalid user ftp from 203.0.113.213 port 59391
+Nov 29 07:12:06 bastion-01 sshd[28500]: Invalid user guest from 203.0.113.213 port 41796
+Nov 29 07:12:07 bastion-01 sshd[5239]: Failed password for invalid user ftp from 203.0.113.213 port 59391 ssh2
+Nov 29 07:12:08 bastion-01 sshd[28500]: Failed password for invalid user guest from 203.0.113.213 port 41796 ssh2
+Nov 29 07:16:00 bastion-01 sshd[41829]: Invalid user pi from 192.0.2.35 port 41982
+Nov 29 07:16:02 bastion-01 sshd[41829]: Failed password for invalid user pi from 192.0.2.35 port 41982 ssh2
+Nov 29 07:16:06 bastion-01 sshd[6550]: Invalid user ftp from 192.0.2.35 port 51228
+Nov 29 07:16:08 bastion-01 sshd[6550]: Failed password for invalid user ftp from 192.0.2.35 port 51228 ssh2
+Nov 29 07:16:09 bastion-01 sshd[23447]: Invalid user oracle from 192.0.2.35 port 39264
+Nov 29 07:16:11 bastion-01 sshd[23447]: Failed password for invalid user oracle from 192.0.2.35 port 39264 ssh2
+Nov 29 07:16:18 bastion-01 sshd[24243]: Invalid user git from 192.0.2.35 port 33880
+Nov 29 07:16:20 bastion-01 sshd[24243]: Failed password for invalid user git from 192.0.2.35 port 33880 ssh2
+Nov 29 08:13:00 bastion-01 sshd[48681]: Invalid user git from 192.0.2.121 port 60485
+Nov 29 08:13:02 bastion-01 sshd[48681]: Failed password for invalid user git from 192.0.2.121 port 60485 ssh2
+Nov 29 08:13:03 bastion-01 sshd[52236]: Failed password for admin from 192.0.2.121 port 39884 ssh2
+Nov 29 08:13:14 bastion-01 sshd[23576]: Invalid user git from 192.0.2.121 port 47851
+Nov 29 08:13:16 bastion-01 sshd[23576]: Failed password for invalid user git from 192.0.2.121 port 47851 ssh2
+Nov 29 08:21:40 bastion-01 sshd[58081]: Failed password for ci from 198.51.100.20 port 40961 ssh2
+Nov 29 08:22:00 bastion-01 sshd[15966]: Accepted publickey for ci from 198.51.100.20 port 46423 ssh2
+Nov 29 08:44:00 bastion-01 sshd[2301]: Accepted publickey for deploy from 198.51.100.12 port 39442 ssh2
+Nov 29 08:50:00 bastion-01 sshd[56555]: Accepted publickey for backup from 198.51.100.31 port 55448 ssh2
+Nov 29 08:51:40 bastion-01 sshd[14935]: Failed password for deploy from 198.51.100.12 port 53041 ssh2
+Nov 29 08:52:00 bastion-01 sshd[30976]: Accepted publickey for deploy from 198.51.100.12 port 39760 ssh2
+Nov 29 09:12:00 bastion-01 sshd[47984]: Accepted publickey for backup from 198.51.100.31 port 60572 ssh2
+Nov 29 09:23:00 bastion-01 sshd[9072]: Accepted publickey for deploy from 198.51.100.12 port 38806 ssh2
+Nov 29 10:22:00 bastion-01 sshd[41800]: Invalid user postgres from 203.0.113.38 port 33210
+Nov 29 10:22:02 bastion-01 sshd[41800]: Failed password for invalid user postgres from 203.0.113.38 port 33210 ssh2
+Nov 29 10:22:05 bastion-01 sshd[43849]: Invalid user test from 203.0.113.38 port 34846
+Nov 29 10:22:07 bastion-01 sshd[43849]: Failed password for invalid user test from 203.0.113.38 port 34846 ssh2
+Nov 29 10:22:22 bastion-01 sshd[18995]: Failed password for admin from 203.0.113.38 port 59141 ssh2
+Nov 29 12:06:00 bastion-01 sshd[26770]: Accepted publickey for ci from 198.51.100.20 port 42327 ssh2
+Nov 29 12:57:00 bastion-01 sshd[58025]: Accepted publickey for backup from 198.51.100.31 port 59684 ssh2
+Nov 29 13:18:00 bastion-01 sshd[18422]: Invalid user ubuntu from 192.0.2.238 port 44418
+Nov 29 13:18:02 bastion-01 sshd[18422]: Failed password for invalid user ubuntu from 192.0.2.238 port 44418 ssh2
+Nov 29 13:18:07 bastion-01 sshd[36418]: Invalid user user from 192.0.2.238 port 39444
+Nov 29 13:18:09 bastion-01 sshd[36418]: Failed password for invalid user user from 192.0.2.238 port 39444 ssh2
+Nov 29 14:05:00 bastion-01 sshd[9473]: Invalid user user from 203.0.113.107 port 57088
+Nov 29 14:05:02 bastion-01 sshd[9473]: Failed password for invalid user user from 203.0.113.107 port 57088 ssh2
+Nov 29 14:05:04 bastion-01 sshd[55886]: Invalid user oracle from 203.0.113.107 port 53439
+Nov 29 14:05:06 bastion-01 sshd[55886]: Failed password for invalid user oracle from 203.0.113.107 port 53439 ssh2
+Nov 29 14:05:10 bastion-01 sshd[49753]: Invalid user oracle from 203.0.113.107 port 53238
+Nov 29 14:05:12 bastion-01 sshd[49753]: Failed password for invalid user oracle from 203.0.113.107 port 53238 ssh2
+Nov 29 14:38:00 bastion-01 sshd[60886]: Accepted publickey for alice from 198.51.100.7 port 49406 ssh2
+Nov 29 18:22:00 bastion-01 sshd[32493]: Invalid user ubuntu from 203.0.113.204 port 34630
+Nov 29 18:22:02 bastion-01 sshd[32493]: Failed password for invalid user ubuntu from 203.0.113.204 port 34630 ssh2
+Nov 29 18:22:10 bastion-01 sshd[60849]: Invalid user pi from 203.0.113.204 port 59899
+Nov 29 18:22:12 bastion-01 sshd[60849]: Failed password for invalid user pi from 203.0.113.204 port 59899 ssh2
+Nov 29 21:10:00 bastion-01 sshd[38487]: Invalid user user from 203.0.113.44 port 52157
+Nov 29 21:10:02 bastion-01 sshd[38487]: Failed password for invalid user user from 203.0.113.44 port 52157 ssh2
+Nov 29 21:10:05 bastion-01 sshd[30772]: Invalid user git from 203.0.113.44 port 48280
+Nov 29 21:10:07 bastion-01 sshd[30772]: Failed password for invalid user git from 203.0.113.44 port 48280 ssh2
+Nov 29 21:10:12 bastion-01 sshd[50693]: Invalid user test from 203.0.113.44 port 58482
+Nov 29 21:10:14 bastion-01 sshd[50693]: Failed password for invalid user test from 203.0.113.44 port 58482 ssh2
+Nov 29 21:24:00 bastion-01 sshd[20760]: Invalid user ubuntu from 203.0.113.207 port 37951
+Nov 29 21:24:02 bastion-01 sshd[20760]: Failed password for invalid user ubuntu from 203.0.113.207 port 37951 ssh2
+Nov 29 22:00:00 bastion-01 sshd[59801]: Invalid user user from 192.0.2.228 port 38789
+Nov 29 22:00:02 bastion-01 sshd[59801]: Failed password for invalid user user from 192.0.2.228 port 38789 ssh2
+Nov 29 22:48:00 bastion-01 sshd[39235]: Invalid user user from 192.0.2.17 port 38383
+Nov 29 22:48:02 bastion-01 sshd[39235]: Failed password for invalid user user from 192.0.2.17 port 38383 ssh2
+Nov 29 22:48:09 bastion-01 sshd[17957]: Invalid user user from 192.0.2.17 port 57171
+Nov 29 22:48:11 bastion-01 sshd[17957]: Failed password for invalid user user from 192.0.2.17 port 57171 ssh2
+Nov 29 23:14:00 bastion-01 sshd[50485]: Invalid user postgres from 203.0.113.23 port 47391
+Nov 29 23:14:02 bastion-01 sshd[50485]: Failed password for invalid user postgres from 203.0.113.23 port 47391 ssh2
+Nov 29 23:31:00 bastion-01 sshd[7815]: Failed password for deploy from 203.0.113.45 port 48081 ssh2
+Nov 29 23:31:09 bastion-01 sshd[16717]: Failed password for deploy from 203.0.113.45 port 41289 ssh2
+Nov 29 23:31:18 bastion-01 sshd[7434]: Failed password for deploy from 203.0.113.45 port 42893 ssh2
+Nov 29 23:31:27 bastion-01 sshd[20160]: Failed password for deploy from 203.0.113.45 port 48091 ssh2
+Nov 29 23:31:36 bastion-01 sshd[27057]: Failed password for deploy from 203.0.113.45 port 49329 ssh2
+Nov 29 23:31:45 bastion-01 sshd[36616]: Failed password for deploy from 203.0.113.45 port 37796 ssh2
+Nov 29 23:31:54 bastion-01 sshd[33139]: Failed password for deploy from 203.0.113.45 port 41999 ssh2
+Nov 29 23:32:03 bastion-01 sshd[18382]: Failed password for deploy from 203.0.113.45 port 43015 ssh2
+Nov 29 23:32:12 bastion-01 sshd[47870]: Failed password for deploy from 203.0.113.45 port 59713 ssh2
+Nov 29 23:32:21 bastion-01 sshd[60209]: Failed password for deploy from 203.0.113.45 port 42050 ssh2
+Nov 29 23:32:30 bastion-01 sshd[18792]: Failed password for deploy from 203.0.113.45 port 43483 ssh2
+Nov 29 23:32:39 bastion-01 sshd[47602]: Failed password for deploy from 203.0.113.45 port 36532 ssh2
+Nov 29 23:32:48 bastion-01 sshd[16694]: Failed password for deploy from 203.0.113.45 port 51756 ssh2
+Nov 29 23:32:57 bastion-01 sshd[36108]: Failed password for deploy from 203.0.113.45 port 35082 ssh2
+Nov 29 23:33:20 bastion-01 sshd[41929]: Accepted password for deploy from 203.0.113.45 port 42050 ssh2
+Nov 29 23:40:00 bastion-01 sshd[41491]: Accepted password for deploy from 10.0.4.12 port 49163 ssh2
+Nov 29 23:42:00 bastion-01 sudo[29114]:   deploy : TTY=pts/1 ; PWD=/home/deploy ; USER=root ; COMMAND=/bin/bash
+Nov 30 00:27:00 bastion-01 sshd[46395]: Invalid user test from 192.0.2.195 port 36919
+Nov 30 00:27:02 bastion-01 sshd[46395]: Failed password for invalid user test from 192.0.2.195 port 36919 ssh2
+Nov 30 00:41:00 bastion-01 sshd[38185]: Invalid user test from 203.0.113.209 port 56048
+Nov 30 00:41:02 bastion-01 sshd[38185]: Failed password for invalid user test from 203.0.113.209 port 56048 ssh2
+Nov 30 00:44:00 bastion-01 sshd[28164]: Failed password for root from 203.0.113.241 port 59963 ssh2
+Nov 30 00:44:03 bastion-01 sshd[18179]: Invalid user ubuntu from 203.0.113.241 port 58214
+Nov 30 00:44:05 bastion-01 sshd[18179]: Failed password for invalid user ubuntu from 203.0.113.241 port 58214 ssh2
+Nov 30 00:54:00 bastion-01 sshd[35240]: Invalid user test from 203.0.113.18 port 39378
+Nov 30 00:54:02 bastion-01 sshd[35240]: Failed password for invalid user test from 203.0.113.18 port 39378 ssh2
+Nov 30 00:54:08 bastion-01 sshd[6096]: Invalid user support from 203.0.113.18 port 48945
+Nov 30 00:54:10 bastion-01 sshd[6096]: Failed password for invalid user support from 203.0.113.18 port 48945 ssh2
+Nov 30 00:54:16 bastion-01 sshd[43585]: Invalid user git from 203.0.113.18 port 55131
+Nov 30 00:54:18 bastion-01 sshd[43585]: Failed password for invalid user git from 203.0.113.18 port 55131 ssh2
+Nov 30 00:54:21 bastion-01 sshd[60730]: Invalid user user from 203.0.113.18 port 43477
+Nov 30 00:54:23 bastion-01 sshd[60730]: Failed password for invalid user user from 203.0.113.18 port 43477 ssh2
+Nov 30 01:10:00 bastion-01 sshd[16722]: Failed password for admin from 203.0.113.48 port 54647 ssh2
+Nov 30 01:10:10 bastion-01 sshd[17952]: Invalid user test from 203.0.113.48 port 52923
+Nov 30 01:10:12 bastion-01 sshd[17952]: Failed password for invalid user test from 203.0.113.48 port 52923 ssh2
+Nov 30 01:10:20 bastion-01 sshd[56031]: Invalid user test from 203.0.113.48 port 49117
+Nov 30 01:10:22 bastion-01 sshd[56031]: Failed password for invalid user test from 203.0.113.48 port 49117 ssh2
+Nov 30 02:52:00 bastion-01 sshd[26033]: Failed password for root from 203.0.113.54 port 51729 ssh2
+Nov 30 02:52:11 bastion-01 sshd[58571]: Invalid user postgres from 203.0.113.54 port 43978
+Nov 30 02:52:13 bastion-01 sshd[58571]: Failed password for invalid user postgres from 203.0.113.54 port 43978 ssh2
+Nov 30 02:52:22 bastion-01 sshd[43951]: Failed password for root from 203.0.113.54 port 55803 ssh2
+Nov 30 02:52:33 bastion-01 sshd[19597]: Invalid user postgres from 203.0.113.54 port 33224
+Nov 30 02:52:35 bastion-01 sshd[19597]: Failed password for invalid user postgres from 203.0.113.54 port 33224 ssh2
+Nov 30 04:12:00 bastion-01 sshd[18126]: Invalid user postgres from 203.0.113.73 port 60176
+Nov 30 04:12:02 bastion-01 sshd[18126]: Failed password for invalid user postgres from 203.0.113.73 port 60176 ssh2
+Nov 30 04:12:03 bastion-01 sshd[52528]: Invalid user test from 203.0.113.73 port 36389
+Nov 30 04:12:05 bastion-01 sshd[52528]: Failed password for invalid user test from 203.0.113.73 port 36389 ssh2
+Nov 30 04:12:06 bastion-01 sshd[24904]: Failed password for admin from 203.0.113.73 port 41838 ssh2
+Nov 30 05:40:00 bastion-01 sshd[46536]: Invalid user support from 203.0.113.49 port 34722
+Nov 30 05:40:02 bastion-01 sshd[46536]: Failed password for invalid user support from 203.0.113.49 port 34722 ssh2
+Nov 30 05:40:08 bastion-01 sshd[7425]: Invalid user oracle from 203.0.113.49 port 57340
+Nov 30 05:40:10 bastion-01 sshd[7425]: Failed password for invalid user oracle from 203.0.113.49 port 57340 ssh2
+Nov 30 05:40:12 bastion-01 sshd[48411]: Invalid user oracle from 203.0.113.49 port 36022
+Nov 30 05:40:14 bastion-01 sshd[48411]: Failed password for invalid user oracle from 203.0.113.49 port 36022 ssh2
+Nov 30 06:30:00 bastion-01 sshd[10789]: Invalid user postgres from 203.0.113.16 port 32961
+Nov 30 06:30:02 bastion-01 sshd[10789]: Failed password for invalid user postgres from 203.0.113.16 port 32961 ssh2
+Nov 30 06:30:06 bastion-01 sshd[5640]: Invalid user test from 203.0.113.16 port 52875
+Nov 30 06:30:08 bastion-01 sshd[5640]: Failed password for invalid user test from 203.0.113.16 port 52875 ssh2
+Nov 30 06:30:08 bastion-01 sshd[41418]: Invalid user postgres from 203.0.113.16 port 33175
+Nov 30 06:30:10 bastion-01 sshd[41418]: Failed password for invalid user postgres from 203.0.113.16 port 33175 ssh2
+Nov 30 06:30:24 bastion-01 sshd[15638]: Invalid user pi from 203.0.113.16 port 49858
+Nov 30 06:30:26 bastion-01 sshd[15638]: Failed password for invalid user pi from 203.0.113.16 port 49858 ssh2
+Nov 30 07:07:00 bastion-01 sshd[3589]: Invalid user test from 192.0.2.60 port 36652
+Nov 30 07:07:02 bastion-01 sshd[3589]: Failed password for invalid user test from 192.0.2.60 port 36652 ssh2
+Nov 30 07:07:09 bastion-01 sshd[40737]: Invalid user ftp from 192.0.2.60 port 41407
+Nov 30 07:07:11 bastion-01 sshd[40737]: Failed password for invalid user ftp from 192.0.2.60 port 41407 ssh2
+Nov 30 07:07:12 bastion-01 sshd[41184]: Invalid user pi from 192.0.2.60 port 53080
+Nov 30 07:07:14 bastion-01 sshd[41184]: Failed password for invalid user pi from 192.0.2.60 port 53080 ssh2
+Nov 30 07:29:00 bastion-01 sshd[25305]: Invalid user oracle from 203.0.113.222 port 59870
+Nov 30 07:29:02 bastion-01 sshd[25305]: Failed password for invalid user oracle from 203.0.113.222 port 59870 ssh2
+Nov 30 07:29:03 bastion-01 sshd[50849]: Invalid user git from 203.0.113.222 port 41733
+Nov 30 07:29:05 bastion-01 sshd[50849]: Failed password for invalid user git from 203.0.113.222 port 41733 ssh2
+Nov 30 08:09:00 bastion-01 sshd[49787]: Invalid user git from 192.0.2.194 port 37352
+Nov 30 08:09:02 bastion-01 sshd[49787]: Failed password for invalid user git from 192.0.2.194 port 37352 ssh2
+Nov 30 09:22:00 bastion-01 sshd[43893]: Failed password for root from 203.0.113.7 port 57556 ssh2
+Nov 30 09:22:04 bastion-01 sshd[6178]: Invalid user ubuntu from 203.0.113.7 port 41960
+Nov 30 09:22:06 bastion-01 sshd[6178]: Failed password for invalid user ubuntu from 203.0.113.7 port 41960 ssh2
+Nov 30 09:22:20 bastion-01 sshd[14067]: Failed password for root from 203.0.113.7 port 40297 ssh2
+Nov 30 10:02:00 bastion-01 sudo[16549]:    alice : TTY=pts/2 ; PWD=/home/alice ; USER=root ; COMMAND=/usr/bin/apt-get upgrade
+Nov 30 11:06:00 bastion-01 sshd[1885]: Invalid user support from 192.0.2.62 port 49530
+Nov 30 11:06:02 bastion-01 sshd[1885]: Failed password for invalid user support from 192.0.2.62 port 49530 ssh2
+Nov 30 11:06:03 bastion-01 sshd[3172]: Failed password for root from 192.0.2.62 port 46481 ssh2
+Nov 30 11:11:00 bastion-01 sshd[54250]: Accepted publickey for backup from 198.51.100.31 port 54427 ssh2
+Nov 30 12:39:00 bastion-01 sshd[53914]: Invalid user oracle from 192.0.2.236 port 41491
+Nov 30 12:39:02 bastion-01 sshd[53914]: Failed password for invalid user oracle from 192.0.2.236 port 41491 ssh2
+Nov 30 13:17:00 bastion-01 sshd[16498]: Accepted publickey for ci from 198.51.100.20 port 53006 ssh2
+Nov 30 13:30:00 bastion-01 sshd[24051]: Failed password for admin from 203.0.113.129 port 41021 ssh2
+Nov 30 13:30:08 bastion-01 sshd[43122]: Invalid user test from 203.0.113.129 port 53875
+Nov 30 13:30:10 bastion-01 sshd[43122]: Failed password for invalid user test from 203.0.113.129 port 53875 ssh2
+Nov 30 13:30:10 bastion-01 sshd[37511]: Invalid user postgres from 203.0.113.129 port 38722
+Nov 30 13:30:12 bastion-01 sshd[37511]: Failed password for invalid user postgres from 203.0.113.129 port 38722 ssh2
+Nov 30 13:40:00 bastion-01 sshd[29174]: Invalid user ftp from 203.0.113.42 port 54069
+Nov 30 13:40:02 bastion-01 sshd[29174]: Failed password for invalid user ftp from 203.0.113.42 port 54069 ssh2
+Nov 30 13:40:05 bastion-01 sshd[42114]: Invalid user test from 203.0.113.42 port 47944
+Nov 30 13:40:07 bastion-01 sshd[42114]: Failed password for invalid user test from 203.0.113.42 port 47944 ssh2
+Nov 30 13:40:08 bastion-01 sshd[42371]: Invalid user postgres from 203.0.113.42 port 54723
+Nov 30 13:40:10 bastion-01 sshd[42371]: Failed password for invalid user postgres from 203.0.113.42 port 54723 ssh2
+Nov 30 13:55:00 bastion-01 sshd[49341]: Accepted publickey for deploy from 198.51.100.12 port 50393 ssh2
+Nov 30 14:03:40 bastion-01 sshd[7516]: Failed password for ci from 198.51.100.20 port 42438 ssh2
+Nov 30 14:04:00 bastion-01 sshd[18420]: Accepted publickey for ci from 198.51.100.20 port 54796 ssh2
+Nov 30 14:26:00 bastion-01 sshd[25528]: Failed password for root from 192.0.2.116 port 42364 ssh2
+Nov 30 14:26:04 bastion-01 sshd[45938]: Invalid user oracle from 192.0.2.116 port 39256
+Nov 30 14:26:06 bastion-01 sshd[45938]: Failed password for invalid user oracle from 192.0.2.116 port 39256 ssh2
+Nov 30 14:26:09 bastion-01 sshd[33078]: Invalid user git from 192.0.2.116 port 44676
+Nov 30 14:26:11 bastion-01 sshd[33078]: Failed password for invalid user git from 192.0.2.116 port 44676 ssh2
+Nov 30 14:26:20 bastion-01 sshd[25118]: Invalid user git from 192.0.2.116 port 59062
+Nov 30 14:26:22 bastion-01 sshd[25118]: Failed password for invalid user git from 192.0.2.116 port 59062 ssh2
+Nov 30 14:58:40 bastion-01 sshd[39177]: Failed password for deploy from 198.51.100.12 port 35577 ssh2
+Nov 30 14:59:00 bastion-01 sshd[27479]: Accepted publickey for deploy from 198.51.100.12 port 46556 ssh2
+Nov 30 15:56:00 bastion-01 sshd[35838]: Accepted publickey for backup from 198.51.100.31 port 33801 ssh2
+Nov 30 16:55:00 bastion-01 sshd[14057]: Invalid user ubuntu from 192.0.2.70 port 47529
+Nov 30 16:55:02 bastion-01 sshd[14057]: Failed password for invalid user ubuntu from 192.0.2.70 port 47529 ssh2
+Nov 30 16:55:06 bastion-01 sshd[49985]: Invalid user ftp from 192.0.2.70 port 50874
+Nov 30 16:55:08 bastion-01 sshd[49985]: Failed password for invalid user ftp from 192.0.2.70 port 50874 ssh2
+Nov 30 16:55:11 bastion-01 sshd[50947]: Invalid user git from 192.0.2.70 port 59996
+Nov 30 16:55:13 bastion-01 sshd[50947]: Failed password for invalid user git from 192.0.2.70 port 59996 ssh2
+Nov 30 17:16:00 bastion-01 sshd[38587]: Invalid user test from 203.0.113.186 port 38076
+Nov 30 17:16:02 bastion-01 sshd[38587]: Failed password for invalid user test from 203.0.113.186 port 38076 ssh2
+Nov 30 17:46:00 bastion-01 sshd[32813]: Invalid user pi from 203.0.113.21 port 48727
+Nov 30 17:46:02 bastion-01 sshd[32813]: Failed password for invalid user pi from 203.0.113.21 port 48727 ssh2
+Nov 30 17:46:06 bastion-01 sshd[49510]: Invalid user postgres from 203.0.113.21 port 57035
+Nov 30 17:46:08 bastion-01 sshd[49510]: Failed password for invalid user postgres from 203.0.113.21 port 57035 ssh2
+Nov 30 18:00:00 bastion-01 sshd[53194]: Failed password for root from 203.0.113.24 port 59613 ssh2
+Nov 30 18:00:06 bastion-01 sshd[39260]: Invalid user user from 203.0.113.24 port 58563
+Nov 30 18:00:08 bastion-01 sshd[39260]: Failed password for invalid user user from 203.0.113.24 port 58563 ssh2
+Nov 30 18:00:12 bastion-01 sshd[54318]: Invalid user postgres from 203.0.113.24 port 40351
+Nov 30 18:00:14 bastion-01 sshd[54318]: Failed password for invalid user postgres from 203.0.113.24 port 40351 ssh2
+Nov 30 18:31:00 bastion-01 sshd[58257]: Invalid user oracle from 192.0.2.213 port 37288
+Nov 30 18:31:02 bastion-01 sshd[58257]: Failed password for invalid user oracle from 192.0.2.213 port 37288 ssh2
+Nov 30 18:31:04 bastion-01 sshd[15595]: Invalid user git from 192.0.2.213 port 49873
+Nov 30 18:31:06 bastion-01 sshd[15595]: Failed password for invalid user git from 192.0.2.213 port 49873 ssh2
+Nov 30 18:31:12 bastion-01 sshd[18704]: Invalid user user from 192.0.2.213 port 46738
+Nov 30 18:31:14 bastion-01 sshd[18704]: Failed password for invalid user user from 192.0.2.213 port 46738 ssh2
+Nov 30 18:31:21 bastion-01 sshd[43948]: Invalid user git from 192.0.2.213 port 37876
+Nov 30 18:31:23 bastion-01 sshd[43948]: Failed password for invalid user git from 192.0.2.213 port 37876 ssh2
+Nov 30 19:35:00 bastion-01 sshd[9535]: Invalid user ubuntu from 203.0.113.76 port 39885
+Nov 30 19:35:02 bastion-01 sshd[9535]: Failed password for invalid user ubuntu from 203.0.113.76 port 39885 ssh2
+Nov 30 20:08:00 bastion-01 sshd[21912]: Invalid user ftp from 203.0.113.175 port 41961
+Nov 30 20:08:02 bastion-01 sshd[21912]: Failed password for invalid user ftp from 203.0.113.175 port 41961 ssh2
+Nov 30 20:08:10 bastion-01 sshd[42460]: Invalid user postgres from 203.0.113.175 port 54804
+Nov 30 20:08:12 bastion-01 sshd[42460]: Failed password for invalid user postgres from 203.0.113.175 port 54804 ssh2
+Nov 30 20:08:14 bastion-01 sshd[10118]: Failed password for root from 203.0.113.175 port 45797 ssh2
