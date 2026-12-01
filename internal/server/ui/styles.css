@@ -219,7 +219,7 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: 13px; }
 .tbl td { padding: 11px 14px; border-bottom: 1px solid var(--line); vertical-align: middle; }
 .tbl tr.click { cursor: pointer; transition: background .15s; }
 .tbl tr.click:hover td { background: rgba(255, 255, 255, .025); }
-.tbl .num { text-align: right; font-variant-numeric: tabular-nums; }
+.tbl .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .tbl .dim { color: var(--muted); }
 .minibar { display: flex; height: 6px; border-radius: 99px; overflow: hidden; background: rgba(255, 255, 255, .05); min-width: 110px; }
 .minibar span { display: block; height: 100%; }
