@@ -1,0 +1,15 @@
+# Loopback demo: the container listens on all of its own interfaces, but the
+# port is published on the host's loopback only.
+services:
+  authtrail:
+    build:
+      context: ..
+    image: authtrail:local
+    environment:
+      AUTHTRAIL_TOKEN: ${AUTHTRAIL_TOKEN:-change-me}
+    ports:
+      - "127.0.0.1:8740:8740"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
